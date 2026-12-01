@@ -1149,3 +1149,7 @@ main p a:not([class]), main li a:not([class]), article p a:not([class]), article
 .article-wrap p a:not([class]), .article-wrap li a:not([class]) { text-decoration: underline; text-underline-offset: 2px; }
 .news-title a { display: inline-block; padding: 4px 0; }
 .backlink { display: inline-flex; align-items: center; min-height: 32px; }
+/* 2026-12-01: on phones the filter rows of /news and /compounds were wider than the screen,
+   so mobile browsers zoomed the whole page out (layout viewport 842px / 702px at 390px). */
+.news-search, .news-filters, .search-box, .filter-buttons { min-width: 0; max-width: 100%; }
+.search-box, .filter-buttons { flex-wrap: wrap; }
