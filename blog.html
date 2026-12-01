@@ -24,22 +24,21 @@
   <meta name="twitter:title" content="Longevity Science Blog: Aging Research, Explained | LCC">
   <meta name="twitter:description" content="Short, sourced commentary on aging science: cellular repair, epigenetic reprogramming, drug repurposing and food-intolerance data. Not medical advice.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/outfit-latin-d8a316f7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-e7277e71.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
   <style>
     .hero-eyebrow,.hero-title,.hero-subtitle,.hero-intro,.hero-updated{opacity:1!important;transform:translateY(0)!important;animation:fadeUp 0.8s ease forwards!important}
     .blog-section{max-width:900px;margin:0 auto;padding:40px 24px}
     .post-card{display:block;background:var(--bg-card);border:1px solid var(--border-bright);border-radius:var(--radius-lg);padding:26px 28px;margin-bottom:20px;text-decoration:none;transition:all 0.3s}
     .post-card:hover{background:var(--bg-card-hover);border-color:rgba(0,221,255,0.35);box-shadow:0 4px 20px rgba(0,0,0,0.25);transform:translateY(-2px)}
-    .post-meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:0.66rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
-    .post-tag{display:inline-block;font-family:var(--font-heading);font-size:0.58rem;font-weight:600;padding:2px 10px;border-radius:100px;letter-spacing:0.3px;text-transform:uppercase;background:rgba(0,221,255,0.12);color:#66eeff;border:1px solid rgba(0,221,255,0.25)}
+    .post-meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:0.75rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:12px}
+    .post-tag{display:inline-block;font-family:var(--font-heading);font-size:0.75rem;font-weight:600;padding:2px 10px;border-radius:100px;letter-spacing:0.3px;text-transform:uppercase;background:rgba(0,221,255,0.12);color:#66eeff;border:1px solid rgba(0,221,255,0.25)}
     .post-tag.reset{background:rgba(168,124,255,0.12);color:#c4a6ff;border:1px solid rgba(168,124,255,0.25)}
     .post-card h2{font-family:var(--font-heading);font-size:1.35rem;font-weight:700;color:var(--text-primary);line-height:1.3;margin-bottom:10px}
     .post-card:hover h2{color:var(--cyan)}
     .post-card p{font-family:var(--font-mono);font-size:0.82rem;line-height:1.7;color:var(--text-secondary);margin:0}
-    .post-readmore{display:inline-block;margin-top:14px;font-family:var(--font-mono);font-size:0.7rem;color:var(--cyan);text-transform:uppercase;letter-spacing:1px}
+    .post-readmore{display:inline-block;margin-top:14px;font-family:var(--font-mono);font-size:0.75rem;color:var(--cyan);text-transform:uppercase;letter-spacing:1px}
   </style>
 
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -61,14 +60,14 @@
     <div style="display:flex;align-items:center;gap:20px;">
       <span style="font-size:0.85rem;font-weight:700;color:#00ddff;text-shadow:0 0 12px rgba(0,221,255,0.3);letter-spacing:1px;">LONGEVITY COMMAND CENTER</span>
       <div style="display:flex;gap:4px;flex-wrap:wrap;">
-        <a href="/" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Home</a>
-        <a href="/compounds" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Compounds</a>
-        <a href="/finance" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Finance</a>
-        <a href="/news" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">News</a>
-        <a href="/blog" style="font-size:0.7rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Blog</a>
-        <a href="/protocols" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Protocols</a>
-        <a href="/sound" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Sound</a>
-        <a href="/nutrition" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Nutrition</a>
+        <a href="/" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Home</a>
+        <a href="/compounds" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Compounds</a>
+        <a href="/finance" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Finance</a>
+        <a href="/news" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">News</a>
+        <a href="/blog" style="font-size:0.75rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Blog</a>
+        <a href="/protocols" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Protocols</a>
+        <a href="/sound" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Sound</a>
+        <a href="/nutrition" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Nutrition</a>
       </div>
     </div>
   </nav>

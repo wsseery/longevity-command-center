@@ -23,9 +23,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SIGHI List: Histamine Intolerance Foods + Lectin Scores">
   <meta name="twitter:description" content="440 foods scored 0-3 for histamine (SIGHI), lectins and net carbs, with where the lists disagree. Educational reference, not medical advice.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/outfit-latin-d8a316f7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-e7277e71.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
   <style>
     /* ===== NUTRITION PAGE SPECIFIC ===== */
@@ -43,7 +42,7 @@
       letter-spacing: -0.01em; margin: 0 0 6px;
     }
     .nutri-kicker {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; letter-spacing: 2px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 2px;
       text-transform: uppercase; color: #00ddff; margin: 0 0 14px;
     }
     .nutri-section p { line-height: 1.72; margin: 0 0 16px; max-width: 74ch; }
@@ -58,11 +57,11 @@
       font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; letter-spacing: 1px;
       text-transform: uppercase; margin: 0 0 4px; color: #e8edf5;
     }
-    .scale-card .src { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: #8892a8; letter-spacing: 0.5px; margin: 0 0 14px; }
+    .scale-card .src { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #8892a8; letter-spacing: 0.5px; margin: 0 0 14px; }
     .scale-card p { font-size: 0.92rem; margin: 0 0 12px; }
     .scale-badge {
       display: inline-block; font-family: 'JetBrains Mono', monospace; font-weight: 700;
-      font-size: 0.72rem; padding: 3px 9px; border-radius: 4px; margin-right: 7px;
+      font-size: 0.75rem; padding: 3px 9px; border-radius: 4px; margin-right: 7px;
     }
     .b-h { background: rgba(0, 221, 255, 0.14); color: #00ddff; border: 1px solid rgba(0, 221, 255, 0.3); }
     .b-l { background: rgba(255, 176, 80, 0.12); color: #ffb050; border: 1px solid rgba(255, 176, 80, 0.28); }
@@ -88,7 +87,7 @@
       width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 560px;
     }
     table.conflict th {
-      text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 0.66rem;
+      text-align: left; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem;
       letter-spacing: 1.2px; text-transform: uppercase; color: #8892a8;
       border-bottom: 1px solid rgba(0, 221, 255, 0.2); padding: 9px 12px 9px 0; font-weight: 500;
     }
@@ -96,12 +95,12 @@
     table.conflict tr:last-child td { border-bottom: 0; }
     .sc { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 0.8rem; white-space: nowrap; }
     .fixchip {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.5px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.5px;
       background: rgba(61, 220, 151, 0.12); color: #3ddc97; border: 1px solid rgba(61,220,151,0.3);
       padding: 2px 6px; border-radius: 3px; white-space: nowrap;
     }
     .nofix {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.5px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.5px;
       background: rgba(255,107,107,0.1); color: #ff6b6b; border: 1px solid rgba(255,107,107,0.26);
       padding: 2px 6px; border-radius: 3px; white-space: nowrap;
     }
@@ -110,7 +109,7 @@
     .nutri-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px; background: rgba(0,221,255,0.1); border: 1px solid rgba(0,221,255,0.14); border-radius: 8px; overflow: hidden; margin: 4px 0 8px; }
     .nutri-stats div { background: #0a0e1a; padding: 18px 16px; }
     .nutri-stats .v { font-family: 'JetBrains Mono', monospace; font-size: 1.6rem; font-weight: 700; color: #00ddff; line-height: 1; }
-    .nutri-stats .k { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 1px; text-transform: uppercase; color: #8892a8; margin-top: 7px; }
+    .nutri-stats .k { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; color: #8892a8; margin-top: 7px; }
 
     /* CTA */
     .cta-block { text-align: center; padding: 46px 0 10px; }
@@ -122,7 +121,7 @@
       box-shadow: 0 0 26px rgba(0, 221, 255, 0.22);
     }
     .cta-btn:hover { background: #6ceaff; box-shadow: 0 0 34px rgba(0, 221, 255, 0.4); }
-    .cta-note { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: #8892a8; margin-top: 14px; letter-spacing: 0.5px; }
+    .cta-note { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #8892a8; margin-top: 14px; letter-spacing: 0.5px; }
 
     /* Disclaimer */
     .disclaimer-block {
@@ -130,7 +129,7 @@
       border-radius: 8px; padding: 22px 24px; margin: 46px 0 10px;
     }
     .disclaimer-block h3 {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 2px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 2px;
       text-transform: uppercase; color: #ff6b6b; margin: 0 0 10px;
     }
     .disclaimer-block p { font-size: 0.88rem; line-height: 1.7; margin: 0 0 10px; color: #a8b3c7; }
@@ -171,14 +170,14 @@
     <div style="display:flex;align-items:center;gap:20px;">
       <span style="font-size:0.85rem;font-weight:700;color:#00ddff;text-shadow:0 0 12px rgba(0,221,255,0.3);letter-spacing:1px;">LONGEVITY COMMAND CENTER</span>
       <div style="display:flex;gap:4px;flex-wrap:wrap;">
-        <a href="/" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Home</a>
-        <a href="/compounds" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Compounds</a>
-        <a href="/finance" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Finance</a>
-        <a href="/news" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">News</a>
-        <a href="/blog" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Blog</a>
-        <a href="/protocols" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Protocols</a>
-        <a href="/sound" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Sound</a>
-        <a href="/nutrition" style="font-size:0.7rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Nutrition</a>
+        <a href="/" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Home</a>
+        <a href="/compounds" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Compounds</a>
+        <a href="/finance" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Finance</a>
+        <a href="/news" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">News</a>
+        <a href="/blog" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Blog</a>
+        <a href="/protocols" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Protocols</a>
+        <a href="/sound" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.color='#00ddff';this.style.borderColor='rgba(0,221,255,0.25)'" onmouseout="this.style.color='#8892a8';this.style.borderColor='rgba(0,221,255,0.08)'">Sound</a>
+        <a href="/nutrition" style="font-size:0.75rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Nutrition</a>
       </div>
     </div>
   </nav>
@@ -279,7 +278,7 @@
       <h2>Where the two protocols contradict each other</h2>
       <p>143 of 440 foods score well on one scale and badly on the other — 45 are histamine-clear but lectin-heavy, and 98 are histamine-flagged but lectin-clean. The tool has a filter that shows only these. The sharpest cluster is the grains: SIGHI rates wheat, bread, pasta, rye, barley and spelt as h0–1, while they sit in the top lectin tier <em>with no preparation escape</em> — wheat germ agglutinin is heat-stable, so cooking does not rescue them.</p>
 
-      <div class="tbl-scroll">
+      <div class="tbl-scroll" tabindex="0">
         <table class="conflict">
           <thead>
             <tr><th>Food</th><th>H</th><th>L</th><th>Preparation escape</th><th>Why they disagree</th></tr>
@@ -294,7 +293,7 @@
             <tr><td>Cashew nut</td><td class="sc n1">1</td><td class="sc n3">3</td><td><span class="fixchip">PREP</span></td><td>Technically a legume-adjacent seed.</td></tr>
             <tr><td>Cucumber · bell pepper</td><td class="sc n0">0</td><td class="sc n2">2</td><td><span class="fixchip">PEEL + DESEED</span></td><td>Cucurbit and nightshade lectins sit in skin and seeds.</td></tr>
             <tr><td>Whole milk</td><td class="sc n0">0</td><td class="sc n2">2</td><td><span class="nofix">NO FIX</span></td><td>Fresh milk is histamine-clear; A1 casein is the lectin-side objection.</td></tr>
-            <tr><td colspan="5" style="border-top:1px solid rgba(0,221,255,0.14);padding-top:14px;color:#8892a8;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:1px;text-transform:uppercase;">— and in the other direction —</td></tr>
+            <tr><td colspan="5" style="border-top:1px solid rgba(0,221,255,0.14);padding-top:14px;color:#8892a8;font-family:'JetBrains Mono',monospace;font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;">— and in the other direction —</td></tr>
             <tr><td>Salami · bacon · dry-cured ham</td><td class="sc n3">3</td><td class="sc n0">0</td><td>—</td><td>Curing and ageing build histamine. No lectin objection at all.</td></tr>
             <tr><td>Dry-aged beef · smoked meat</td><td class="sc n3">3</td><td class="sc n0">0</td><td>—</td><td>Same mechanism: time and smoke.</td></tr>
             <tr><td>Sauerkraut · fermented vegetables</td><td class="sc n3">3</td><td class="sc n0">0</td><td>—</td><td>Fermentation is a histamine factory; lectin-irrelevant.</td></tr>
@@ -313,7 +312,7 @@
       <p><b>This is the part most worth reading carefully.</b> H and L are intolerance scales: they estimate how badly a food is likely to affect you, and the evidence behind them is contested — heavily so on the lectin side. K is not that. It is a macronutrient threshold derived from a published measurement, and <em>nothing about the carb count is in dispute</em>. What is disputed is whether a ketogenic diet benefits any particular person, and this tool does not answer that question and does not try to.</p>
       <p>All three share a 0–3 shape because that makes them usable side by side. They do not share a meaning. A food rated H3 is one a histamine-intolerant person will probably react to; a food rated K3 is one that contains a lot of carbohydrate. Flattening those into a single verdict is exactly the failure this tool exists to avoid.</p>
 
-      <div class="tbl-scroll">
+      <div class="tbl-scroll" tabindex="0">
         <table class="conflict">
           <thead><tr><th>K</th><th>Net carbs per 100&nbsp;g</th><th>What it means</th><th>Foods</th></tr></thead>
           <tbody>
@@ -329,7 +328,7 @@
       <h3 style="margin-top:26px;">The 52 foods that are clean on both intolerance scales and still break ketosis</h3>
       <p>This is the set the third scale exists to expose, and it is the one nobody predicts. These foods score H≤1 <em>and</em> L≤1 — genuinely fine on histamine and fine on lectins — and still carry enough carbohydrate to end ketosis. If you were running the two-scale version of this tool and eating to it, these are the foods that were quietly wrecking a ketogenic protocol while every indicator you could see said they were fine.</p>
 
-      <div class="tbl-scroll">
+      <div class="tbl-scroll" tabindex="0">
         <table class="conflict">
           <thead><tr><th>Cluster</th><th>Count</th><th>Examples</th><th>Why it surprises</th></tr></thead>
           <tbody>
