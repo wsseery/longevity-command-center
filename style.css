@@ -1158,3 +1158,6 @@ main p a:not([class]), main li a:not([class]), article p a:not([class]), article
   .news-card .news-card-body { flex: 1 1 100%; min-width: 0; }
   .news-card .news-title { white-space: normal; }
 }
+/* Intro copy on the home page ("What this site covers") and /news (2026-12-01) */
+.section-header p a, .news-intro a { color: var(--cyan); text-decoration: underline; text-underline-offset: 2px; }
+.news-intro .hero-intro { color: var(--text-secondary); }
