@@ -1153,3 +1153,8 @@ main p a:not([class]), main li a:not([class]), article p a:not([class]), article
    so mobile browsers zoomed the whole page out (layout viewport 842px / 702px at 390px). */
 .news-search, .news-filters, .search-box, .filter-buttons { min-width: 0; max-width: 100%; }
 .search-box, .filter-buttons { flex-wrap: wrap; }
+/* News cards on phones: full-width headline that wraps, instead of a one-line ellipsis ~10 characters long. */
+@media (max-width: 768px) {
+  .news-card .news-card-body { flex: 1 1 100%; min-width: 0; }
+  .news-card .news-title { white-space: normal; }
+}
