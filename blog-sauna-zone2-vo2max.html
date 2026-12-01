@@ -24,18 +24,17 @@
   {"@context":"https://schema.org","@type":"BlogPosting","headline":"Does a sauna count as zone 2 cardio? What the research says about heat and VO2 max","description":"A 20-year Finnish study tied frequent sauna use to 40% lower all-cause mortality. But a sauna only looks like zone 2 cardio on a heart-rate monitor. What heat does and doesn't do for VO2 max, one of the strongest predictors of lifespan.","image":"https://longevitycommandcenter.com/assets/og/sauna-zone2-vo2max.png","datePublished":"2026-10-28","dateModified":"2026-10-28","author":{"@type":"Person","name":"Bill Seery"},"publisher":{"@type":"Organization","name":"Longevity Command Center"},"mainEntityOfPage":"https://longevitycommandcenter.com/blog-sauna-zone2-vo2max"}
   </script>
   <meta name="author" content="Bill Seery">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/outfit-latin-d8a316f7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin-e7277e71.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
   <style>
     /* Fallback so the page reads correctly when opened without ./style.css (Drive or chat preview). Zero specificity: the site stylesheet wins on the live site. */
-    :where(:root){--bg-deep:#0a0e1a;--bg-card:#141a2e;--border:rgba(0,221,255,0.08);--border-bright:rgba(0,221,255,0.2);--cyan:#00ddff;--cyan-dim:#00a8c4;--teal:#00ffc8;--text-primary:#e8edf5;--text-secondary:#8892a8;--text-dim:#556080;--font-mono:'JetBrains Mono','Fira Code','Courier New',monospace;--font-heading:'Outfit','Inter',sans-serif;--radius:6px}
+    :where(:root){--bg-deep:#0a0e1a;--bg-card:#141a2e;--border:rgba(0,221,255,0.08);--border-bright:rgba(0,221,255,0.2);--cyan:#00ddff;--cyan-dim:#00a8c4;--teal:#00ffc8;--text-primary:#e8edf5;--text-secondary:#8892a8;--text-dim:#848ea9;--font-mono:'JetBrains Mono','Fira Code','Courier New',monospace;--font-heading:'Outfit','Inter',sans-serif;--radius:6px}
     :where(html,body){background:var(--bg-deep);color:var(--text-primary)}
     .hero-eyebrow,.hero-title,.hero-subtitle,.hero-intro,.hero-updated{opacity:1!important;transform:translateY(0)!important;animation:fadeUp 0.8s ease forwards!important}
     .article-wrap{max-width:760px;margin:0 auto;padding:40px 24px 20px}
-    .article-meta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:0.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:18px}
-    .article-tag{display:inline-block;font-family:var(--font-heading);font-size:0.6rem;font-weight:600;padding:2px 10px;border-radius:100px;letter-spacing:0.3px;text-transform:uppercase;background:rgba(0,221,255,0.12);color:#66eeff;border:1px solid rgba(0,221,255,0.25)}
+    .article-meta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:0.75rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:18px}
+    .article-tag{display:inline-block;font-family:var(--font-heading);font-size:0.75rem;font-weight:600;padding:2px 10px;border-radius:100px;letter-spacing:0.3px;text-transform:uppercase;background:rgba(0,221,255,0.12);color:#66eeff;border:1px solid rgba(0,221,255,0.25)}
     .article-title{font-family:var(--font-heading);font-size:2rem;font-weight:800;line-height:1.2;color:var(--text-primary);margin-bottom:14px;letter-spacing:-0.5px}
     .article-standfirst{font-family:var(--font-heading);font-size:1.05rem;line-height:1.6;color:#d4dbe8;margin-bottom:28px;font-weight:400}
     .article-body{font-family:var(--font-mono);font-size:0.9rem;line-height:1.85;color:var(--text-primary)}
@@ -49,22 +48,22 @@
     .callout{background:var(--bg-card);border:1px solid var(--border-bright);border-left:3px solid var(--cyan);border-radius:var(--radius);padding:16px 20px;margin:24px 0;font-family:var(--font-mono);font-size:0.82rem;line-height:1.7;color:#d4dbe8}
     .callout strong{color:var(--cyan)}
     .scoretable{width:100%;border-collapse:collapse;margin:22px 0;font-family:var(--font-mono);font-size:0.78rem}
-    .scoretable th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-bright);color:#66eeff;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;font-size:0.68rem}
+    .scoretable th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-bright);color:#66eeff;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;font-size:0.75rem}
     .scoretable td{padding:8px 10px;border-bottom:1px solid var(--border);color:#e8edf5;vertical-align:top}
     .tablewrap{overflow-x:auto}
     .scoretable{min-width:0}
     .scoretable td:first-child{white-space:nowrap;padding-right:14px}
     @media(max-width:600px){.scoretable td:first-child{white-space:normal}}
-    .disclaimer{background:rgba(255,176,32,0.06);border:1px solid rgba(255,176,32,0.25);border-radius:var(--radius);padding:14px 18px;margin:32px 0 0;font-family:var(--font-mono);font-size:0.72rem;line-height:1.7;color:#ffcc66}
+    .disclaimer{background:rgba(255,176,32,0.06);border:1px solid rgba(255,176,32,0.25);border-radius:var(--radius);padding:14px 18px;margin:32px 0 0;font-family:var(--font-mono);font-size:0.75rem;line-height:1.7;color:#ffcc66}
     .sources{margin-top:32px;padding-top:24px;border-top:1px solid var(--border)}
     .sources h3{font-family:var(--font-heading);font-size:0.95rem;font-weight:700;color:var(--text-primary);margin-bottom:12px}
-    .sources ol{font-family:var(--font-mono);font-size:0.72rem;line-height:1.7;color:var(--text-secondary);padding-left:18px}
+    .sources ol{font-family:var(--font-mono);font-size:0.75rem;line-height:1.7;color:var(--text-secondary);padding-left:18px}
     .sources a{color:var(--cyan-dim);text-decoration:none}
     .sources a:hover{color:var(--cyan)}
-    .share-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:28px 0 0;font-family:var(--font-mono);font-size:0.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px}
-    .share-btn{font-family:var(--font-mono);font-size:0.68rem;color:var(--cyan);text-decoration:none;padding:6px 14px;border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s}
+    .share-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:28px 0 0;font-family:var(--font-mono);font-size:0.75rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px}
+    .share-btn{font-family:var(--font-mono);font-size:0.75rem;color:var(--cyan);text-decoration:none;padding:6px 14px;border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.3s}
     .share-btn:hover{background:rgba(0,221,255,0.1);border-color:var(--cyan)}
-    .backlink{display:inline-block;font-family:var(--font-mono);font-size:0.72rem;color:var(--text-dim);text-decoration:none;margin-bottom:24px;letter-spacing:0.5px}
+    .backlink{display:inline-block;font-family:var(--font-mono);font-size:0.75rem;color:var(--text-dim);text-decoration:none;margin-bottom:24px;letter-spacing:0.5px}
     .backlink:hover{color:var(--cyan)}
     @media(max-width:600px){.article-title{font-size:1.5rem}}
 .backlink,.article-meta,.share-row>span,.site-footer p{color:var(--text-secondary)}
@@ -75,13 +74,13 @@
     <div style="display:flex;align-items:center;gap:20px;">
       <span style="font-size:0.85rem;font-weight:700;color:#00ddff;text-shadow:0 0 12px rgba(0,221,255,0.3);letter-spacing:1px;">LONGEVITY COMMAND CENTER</span>
       <div style="display:flex;gap:4px;flex-wrap:wrap;">
-        <a href="/" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Home</a>
-        <a href="/compounds" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Compounds</a>
-        <a href="/finance" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Finance</a>
-        <a href="/news" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">News</a>
-        <a href="/blog" style="font-size:0.7rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Blog</a>
-        <a href="/protocols" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Protocols</a>
-        <a href="/sound" style="font-size:0.7rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Sound</a>
+        <a href="/" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Home</a>
+        <a href="/compounds" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Compounds</a>
+        <a href="/finance" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Finance</a>
+        <a href="/news" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">News</a>
+        <a href="/blog" style="font-size:0.75rem;color:#e8edf5;text-decoration:none;padding:6px 14px;background:rgba(0,221,255,0.1);border:1px solid rgba(0,221,255,0.25);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;">Blog</a>
+        <a href="/protocols" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Protocols</a>
+        <a href="/sound" style="font-size:0.75rem;color:#8892a8;text-decoration:none;padding:6px 14px;background:transparent;border:1px solid rgba(0,221,255,0.08);border-radius:4px;letter-spacing:0.5px;text-transform:uppercase;" onmouseover="this.style.color='#00ddff'" onmouseout="this.style.color='#8892a8'">Sound</a>
       </div>
     </div>
   </nav>
@@ -119,7 +118,7 @@
       <h2>Does a sauna mimic zone 2?</h2>
       <p>On the surface, yes. In a 2019 study of <strong>19 volunteers</strong> published in <a href="https://doi.org/10.1016/j.ctim.2019.05.002" target="_blank" rel="noopener noreferrer"><em>Complementary Therapies in Medicine</em></a>, a <strong>25-minute sauna</strong> raised heart rate and blood pressure about as much as a short cycling test at <strong>100 watts</strong>, a moderate effort. Both fell below their starting point during recovery.</p>
       <p>The trouble shows up when you ask <em>where the blood goes</em> and <em>how the heart produces it</em>. A 2001 review of sauna physiology in the <a href="https://doi.org/10.1016/S0002-9343(00)00671-9" target="_blank" rel="noopener noreferrer"><em>American Journal of Medicine</em></a> lays it out:</p>
-      <div class="tablewrap">
+      <div class="tablewrap" tabindex="0">
       <table class="scoretable">
         <tr><th>During a sauna</th><th>What happens</th></tr>
         <tr><td>Heart rate</td><td>Up to about 100 beats a minute in regular users at moderate heat, and up to 150 in intense sessions or people new to it</td></tr>
@@ -137,7 +136,7 @@
       <p><strong>A randomized trial from the same Finnish group.</strong> In 2022, researchers randomly assigned <strong>47 inactive adults</strong> (average age 49), each with at least one cardiovascular risk factor, to one of three groups for <strong>8 weeks</strong>: guideline-based exercise followed by a <strong>15-minute sauna</strong>, the same exercise with no sauna, or neither. Both exercise groups got fitter. Compared with exercise alone, the exercise-plus-sauna group gained an extra <strong>2.7 ml/kg/min</strong> of VO2 max, had systolic blood pressure <strong>8 mmHg lower</strong>, and had lower total cholesterol. It was published in the <a href="https://doi.org/10.1152/ajpregu.00076.2022" target="_blank" rel="noopener noreferrer"><em>American Journal of Physiology</em></a>. It is a small trial and the range of possible effects is wide (the VO2 max gain could plausibly be anywhere from 0.2 to 5.3), but it is a controlled comparison, which the mortality studies are not.</p>
       <p><strong>Easy training in the heat.</strong> A 2010 University of Oregon study in the <a href="https://doi.org/10.1152/japplphysiol.00495.2010" target="_blank" rel="noopener noreferrer"><em>Journal of Applied Physiology</em></a> had <strong>12 trained cyclists</strong> ride at an easy pace, about 50% of their VO2 max, in a 40&deg;C (104&deg;F) chamber for <strong>10 days</strong>. Their VO2 max rose about <strong>5%</strong> when tested in cool conditions and about <strong>8%</strong> in the heat. Their plasma volume (the liquid part of the blood) grew about <strong>6.5%</strong>. A control group of <strong>8 cyclists</strong> doing identical work in a cool room showed no change. The authors chose that easy pace precisely because it is too light to improve fitness on its own, which points to the heat as the cause.</p>
       <p><strong>Fitness plus sauna, over 26 years.</strong> Going back to the Finnish men, a 2018 analysis in <a href="https://doi.org/10.1080/07853890.2017.1387927" target="_blank" rel="noopener noreferrer"><em>Annals of Medicine</em></a> looked at <strong>2,277</strong> of them whose fitness had been measured directly, followed for a median of <strong>26.1 years</strong>. It split them by fitness (above or below the median) and by sauna habit (3&ndash;7 sessions a week versus 2 or fewer):</p>
-      <div class="tablewrap">
+      <div class="tablewrap" tabindex="0">
       <table class="scoretable">
         <tr><th>Group</th><th>Risk of death, any cause</th><th>Risk of cardiovascular death</th></tr>
         <tr><td>Low fitness, infrequent sauna</td><td>Reference</td><td>Reference</td></tr>

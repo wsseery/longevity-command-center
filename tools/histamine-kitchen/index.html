@@ -28,17 +28,206 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://longevitycommandcenter.com/og-image.png">
 <title>Histamine &amp; Lectin Food Checker: Crosscheck Kitchen</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-d8b4e62d.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
+/* Self-hosted fonts (Newsreader, IBM Plex Sans/Mono; SIL OFL 1.1), latin + latin-ext (2026-12-01 site audit). */
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-ext-4a23f6b8.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-ac5ee02b.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-ext-e35bab18.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-50879063.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-ext-b058013d.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-latin-d5549a5e.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-ext-69ec3099.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-d8b4e62d.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-ext-69ec3099.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-d8b4e62d.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-ext-69ec3099.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-d8b4e62d.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-ext-69ec3099.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-sans-latin-d8b4e62d.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-ext-cde614fc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-6a186729.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-ext-a40c6200.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-5d70b133.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-ext-a40c6200.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/fonts/newsreader-latin-5d70b133.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root{
   --paper:#F4F6F4; --surface:#FFFFFF; --surface-2:#EAEFEC; --line:#D5DEDA;
   --ink:#0F1E1B; --muted:#5A6D68;
   --accent:#0E5D57; --accent-soft:#DCEAE7; --on-accent:#FFFFFF;
-  --copper:#B4552D;
-  --s0:#2F7D4F; --s1:#9C7514; --s2:#B4521C; --s3:#9C2A2A;
+  --copper:#8F3F1F;
+  /* s0-s2 darkened 2026-12-01 to pass WCAG AA (4.5:1) on their -bg tints */
+  --s0:#24663F; --s1:#785A0C; --s2:#93410F; --s3:#9C2A2A;
   --s0-bg:#E4F0E8; --s1-bg:#F5EBD4; --s2-bg:#F7E4D8; --s3-bg:#F6DEDE;
   --flag:#5A4785; --flag-bg:#EAE5F4;
   --shadow:0 1px 2px rgba(15,30,27,.05), 0 8px 24px -12px rgba(15,30,27,.16);
@@ -88,7 +277,7 @@ header.top{
 .mark{display:flex; align-items:center; gap:11px; margin-right:auto}
 .mark svg{display:block; flex:none}
 .mark .name{font-family:"Newsreader",Georgia,serif; font-size:23px; font-weight:600; letter-spacing:-.01em; line-height:1.1}
-.mark .sub{font-size:10px; letter-spacing:.15em; text-transform:uppercase; color:var(--muted); margin-top:2px}
+.mark .sub{font-size:12px; letter-spacing:.15em; text-transform:uppercase; color:var(--muted); margin-top:2px}
 .tabs{display:flex; gap:4px; background:var(--surface-2); padding:4px; border-radius:var(--r)}
 .tab{
   border:0; background:transparent; color:var(--muted); cursor:pointer;
@@ -102,7 +291,7 @@ main{padding:26px 0 70px}
 .panel.on{display:block}
 
 .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--shadow)}
-.eyebrow{font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600}
+.eyebrow{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600}
 .lede{color:var(--muted); max-width:66ch; margin:6px 0 0}
 .seg{display:inline-flex; background:var(--surface-2); border-radius:8px; padding:3px; gap:2px; flex-wrap:wrap}
 .seg button{
@@ -121,14 +310,14 @@ select, input[type=text], textarea{
 }
 .btn:hover{filter:brightness(1.08)}
 .btn.ghost{background:transparent; color:var(--accent)}
-.field-label{display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:6px}
+.field-label{display:block; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:6px}
 
 /* score system */
 .badge{
   display:inline-flex; align-items:center; gap:5px; padding:2px 8px; border-radius:999px;
-  font-size:11.5px; font-weight:600; white-space:nowrap;
+  font-size:12px; font-weight:600; white-space:nowrap;
 }
-.badge .k{font-size:9.5px; letter-spacing:.08em; opacity:.72}
+.badge .k{font-size:12px; letter-spacing:.08em; opacity:.72}
 .badge .n{font-family:"IBM Plex Mono",monospace; font-size:12px; font-weight:600}
 .badge.full{padding-right:10px}
 .s0{color:var(--s0); background:var(--s0-bg)}
@@ -137,14 +326,14 @@ select, input[type=text], textarea{
 .s3{color:var(--s3); background:var(--s3-bg)}
 .scores{display:flex; flex-direction:column; gap:4px; align-items:flex-end; flex:none}
 .chip{
-  display:inline-block; padding:1px 8px; border-radius:999px; font-size:11px; font-weight:600;
+  display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600;
   letter-spacing:.03em; color:var(--flag); background:var(--flag-bg); white-space:nowrap;
 }
 .chip.keto{color:var(--accent); background:var(--accent-soft)}
 .chip.prep{color:var(--copper); background:color-mix(in srgb, var(--copper) 14%, transparent)}
 .chip.q{color:var(--muted); background:var(--surface-2)}
 .chip.trace{color:var(--muted); background:var(--surface-2); font-style:italic}
-.food .netc{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--muted); margin-top:2px}
+.food .netc{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--muted); margin-top:2px}
 
 /* checker */
 .searchrow{display:flex; gap:10px; align-items:center; margin:18px 0 14px}
@@ -166,7 +355,7 @@ select, input[type=text], textarea{
 .food .stripe i{flex:1}
 .food .hd{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
 .food .nm{font-weight:600; font-size:14.5px; line-height:1.3}
-.food .cat{font-size:11px; color:var(--muted); margin-top:1px}
+.food .cat{font-size:12px; color:var(--muted); margin-top:1px}
 .food .flags{display:flex; gap:5px; flex-wrap:wrap; margin-top:9px}
 .food .note{font-size:12.5px; color:var(--muted); margin-top:8px; line-height:1.5}
 .food .note b{color:var(--ink); font-weight:600}
@@ -191,7 +380,7 @@ textarea#paste{width:100%; min-height:240px; resize:vertical; line-height:1.7; f
 }
 .scanline:last-child{border-bottom:0}
 .scanline .raw{flex:1; min-width:0; overflow-wrap:anywhere}
-.scanline .hit{font-size:11.5px; color:var(--muted)}
+.scanline .hit{font-size:12px; color:var(--muted)}
 .scanline .sc{display:flex; gap:4px; flex:none}
 
 /* builder */
@@ -209,7 +398,7 @@ textarea#paste{width:100%; min-height:240px; resize:vertical; line-height:1.7; f
 .recipes{display:grid; gap:10px}
 .rec{padding:14px 16px; border-radius:var(--r); background:var(--surface); border:1px solid var(--line)}
 .rec .rh{display:flex; align-items:flex-start; gap:12px; justify-content:space-between}
-.rec .slot{font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600}
+.rec .slot{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600}
 .rec h4{margin:2px 0 0; font-family:"Newsreader",Georgia,serif; font-size:18px; font-weight:600}
 .rec .blurb{font-size:13px; color:var(--muted); margin:6px 0 0}
 .rec details{margin-top:10px}
@@ -222,7 +411,7 @@ textarea#paste{width:100%; min-height:240px; resize:vertical; line-height:1.7; f
 .shop{margin-top:30px; padding:18px 20px}
 .shopcols{columns:3 200px; column-gap:26px; margin-top:12px}
 .shopcat{break-inside:avoid; margin-bottom:16px}
-.shopcat h4{font-size:11px; letter-spacing:.11em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; font-weight:700}
+.shopcat h4{font-size:12px; letter-spacing:.11em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; font-weight:700}
 .shopcat label{display:flex; gap:8px; align-items:baseline; font-size:13.5px; padding:2px 0; cursor:pointer}
 .shopcat input{accent-color:var(--accent); margin-top:3px}
 .rules{padding:16px 18px; margin-top:26px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--r)}
@@ -250,6 +439,8 @@ footer .sitelinks a{color:var(--accent)}
   .rec,.card{box-shadow:none; border-color:#bbb; break-inside:avoid}
   .shopcols{columns:3}
 }
+/* 2026-12-01 site audit: tap targets >= 24px (WCAG 2.2 2.5.8) */
+nav.sitebar a,header.top a{display:inline-flex;align-items:center;min-height:32px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","@id":"https://longevitycommandcenter.com/tools/histamine-kitchen/#app","name":"Crosscheck Kitchen","url":"https://longevitycommandcenter.com/tools/histamine-kitchen/","description":"Free food checker: look up 440 foods on independent histamine (SIGHI), lectin and net-carb 0-3 scales, scan an ingredient list or build a menu. Runs in the browser. Educational, not medical advice.","applicationCategory":"LifestyleApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","@id":"https://longevitycommandcenter.com/#organization","name":"Longevity Command Center"},"isPartOf":{"@id":"https://longevitycommandcenter.com/#website"},"inLanguage":"en"}
@@ -346,7 +537,7 @@ footer .sitelinks a{color:var(--accent)}
       </div>
       <div>
         <span class="field-label" style="margin-bottom:4px">Category</span>
-        <select id="cat"><option value="">All categories</option></select>
+        <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
       </div>
       <div style="display:flex; gap:14px; flex-wrap:wrap; align-self:flex-end; padding-bottom:5px">
         <label class="chk"><input type="checkbox" id="fketo"> Keto only</label>
@@ -436,7 +627,7 @@ footer .sitelinks a{color:var(--accent)}
           <button data-kceil="1" aria-pressed="true">Allow 1</button>
           <button data-kceil="2" aria-pressed="false">Allow 2</button>
         </div>
-        <p style="font-size:11.5px; color:var(--muted); margin:6px 0 0">Highest net-carb band any single ingredient may reach. Spices and condiments are exempt &mdash; they are scored per 100&nbsp;g.</p>
+        <p style="font-size:12px; color:var(--muted); margin:6px 0 0">Highest net-carb band any single ingredient may reach. Spices and condiments are exempt &mdash; they are scored per 100&nbsp;g.</p>
       </div>
       <div class="grp">
         <label class="chk"><input type="checkbox" id="bketo" checked> Keto only</label>
@@ -444,7 +635,7 @@ footer .sitelinks a{color:var(--accent)}
       <div class="grp">
         <span class="field-label">Also avoid</span>
         <input type="text" id="excl" placeholder="e.g. pork, dairy, onion" style="width:100%">
-        <p style="font-size:11.5px; color:var(--muted); margin:6px 0 0">Comma-separated. Matches ingredient names.</p>
+        <p style="font-size:12px; color:var(--muted); margin:6px 0 0">Comma-separated. Matches ingredient names.</p>
       </div>
       <button class="btn" id="gen" style="width:100%">Generate menu</button>
       <button class="btn ghost" id="printbtn" style="width:100%; margin-top:8px">Print menu &amp; list</button>
