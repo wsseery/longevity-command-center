@@ -192,3 +192,9 @@
   to = "/blog-biotech-mutual-funds-vs-longevity-funds"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/blog-life-sciences-growth-equity.html"
+  to = "/blog-life-sciences-growth-equity"
+  status = 301
+  force = true
