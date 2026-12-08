@@ -198,3 +198,9 @@
   to = "/blog-life-sciences-growth-equity"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/blog-publicly-traded-longevity-companies.html"
+  to = "/blog-publicly-traded-longevity-companies"
+  status = 301
+  force = true
