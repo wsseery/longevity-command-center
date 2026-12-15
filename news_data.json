@@ -1,153 +1,287 @@
 [
   {
-    "title": "An Example of Intensive Lipid Lowering Therapy Producing Atherosclerotic Plaque Regression",
-    "source": "Fight Aging!",
-    "date": "2026-12-08",
+    "title": "Inflammation sensors STING and cGAS take center stage in aging-brain and lifespan research",
+    "source": "AI Analysis",
+    "date": "2026-12-14",
     "category": "Research",
-    "importance": "normal",
-    "description": "Atherosclerotic cardiovascular disease is driven by the growth of fatty plaques in blood vessel walls. Cholesterol is vital to all cells, and is carried out from the liver in the blood attached to LDL particles. When too much LDL-cholesterol ends up embedded in some part of the…",
-    "url": "https://www.fightaging.org/archives/2026/12/an-example-of-intensive-lipid-lowering-therapy-producing-atherosclerotic-plaque-regression/",
-    "top_development": false
-  },
-  {
-    "title": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
-    "source": "Fight Aging!",
-    "date": "2026-12-08",
-    "category": "Clinical Trials",
     "importance": "high",
-    "description": "The evidence for regular use of hyperbaric oxygen therapy to slow aging is poor, the optimal dosing for this goal is in any case unknown, and this lack of data is unlikely to be meaningfully addressed any time soon. There is too little profit in providing hyperbaric oxygen…",
-    "url": "https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness/",
+    "description": "This week's mouse studies point to innate-immune signaling as a lever: STING-deficient mice showed about 10% longer median lifespan, and blocking cGAS-STING in microglia improved amyloid clearance. A new review frames protein pathology, senescence and innate immunity as a self-reinforcing loop. All findings are preclinical.",
+    "url": "https://www.fightaging.org/archives/2026/12/sting-deficiency-extends-median-lifespan-in-mice/",
     "top_development": true
   },
   {
-    "title": "Aged Peripheral Neurons Exhibit Impaired Axonal Translation",
+    "title": "Geroscience trial pipeline is large but early-stage, and a new NR trial shows how hard endpoints are",
+    "source": "AI Analysis",
+    "date": "2026-12-14",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "A Lancet Healthy Longevity review counted 193 trials of 131 agents as of Jan 1, 2026, most in Phase 1 or 2 and aimed at age-related diseases rather than aging itself. Separately, a preprint RCT in 80 adults over 65 found nicotinamide riboside, time-restricted eating and exercise did not change the primary IL-6 outcome.",
+    "url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/",
+    "top_development": true
+  },
+  {
+    "title": "Obesity drug race: Foundayo cleared for type 2 diabetes as retatrutide tops Zepbound head-to-head",
+    "source": "AI Analysis",
+    "date": "2026-12-14",
+    "category": "Biotech",
+    "importance": "high",
+    "description": "The FDA approved Lilly's oral GLP-1 Foundayo for type 2 diabetes on Dec 12. In Lilly's TRIUMPH-5 topline, retatrutide produced 25.7% mean weight loss versus 20.3% on Zepbound at 80 weeks in 863 adults, with side-effect discontinuations about twice as common. Results are company-reported.",
+    "url": "https://news.longevitydocs.org/therapeutics/retatrutide-vs-zepbound-tirzepatide-triumph-5-phase-3-head-to-head-topline-2026",
+    "top_development": true
+  },
+  {
+    "title": "Tau antibody lowers spinal fluid tau but misses on PET; Voyager discontinues VY7523",
+    "source": "AI Analysis",
+    "date": "2026-12-14",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "In 56 people with early Alzheimer's, Voyager's VY7523 was well tolerated and cut spinal-fluid tau by more than 70%, but did not slow tau buildup on PET brain scans, and the company is dropping the program. The result is another reminder that biomarker movement does not guarantee a clinical-grade effect.",
+    "url": "https://news.longevitydocs.org/therapeutics/voyager-vy7523-anti-tau-antibody-alzheimers-mad-tau-pet-missed-discontinued-2026",
+    "top_development": true
+  },
+  {
+    "title": "Biological-age tests move into consumer products and clinics, with mixed evidence of added value",
+    "source": "AI Analysis",
+    "date": "2026-12-14",
+    "category": "Industry",
+    "importance": "high",
+    "description": "Apple's redesigned Health app adds a Health Age metric, and Humanaut markets a biological-age guarantee. Research this week is mixed: six of nine methylation clocks tracked memory decline in a Singapore cohort (DunedinPACE did not), and a routine-lab biological age predicted post-surgical deaths but added little once full clinical data were included.",
+    "url": "https://digitaltrends.com/phones/apple-health-app-redesign-health-age-ai-insights",
+    "top_development": true
+  },
+  {
+    "title": "Chimeric Antigen Receptor T Cells for the Brain",
     "source": "Fight Aging!",
+    "date": "2026-12-15",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers report an engineered CAR design, called 4X3, that favors stem-like memory T cell states, allowing engineered T cells to persist in the brain where conventional CARs with the same binder fail.",
+    "url": "https://www.fightaging.org/archives/2026/12/chimeric-antigen-receptor-t-cells-for-the-brain"
+  },
+  {
+    "title": "nuBioAge announces CALM 2027 longevity medicine conference in Fort Lauderdale",
+    "source": "PR Newswire",
+    "date": "2026-12-15",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "The physician-focused nuBioAge ecosystem will hold its Clinical Application of Longevity Medicine conference Feb 19-20, 2027 at the Omni Hotel in Fort Lauderdale; advance registration is $997 through Dec 31.",
+    "url": "https://prnewswire.com/news-releases/nubioage-announces-calm-2027-bringing-together-industry-leaders-to-advance-the-practice-of-longevity-medicine-302967139.html"
+  },
+  {
+    "title": "A Potential Molecular Reason Why Exercise Improves Memory",
+    "source": "Lifespan.io",
+    "date": "2026-12-14",
+    "category": "Research",
+    "importance": "normal",
+    "description": "In Nature Aging, researchers found that exercise-produced extracellular vesicles carrying FNDC5/irisin improved memory in an Alzheimer's mouse model; young men's irisin and BDNF levels also rose after six weeks of HIIT.",
+    "url": "https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/"
+  },
+  {
+    "title": "Another Aging Clock Based on Retinal Images",
+    "source": "Fight Aging!",
+    "date": "2026-12-14",
+    "category": "Research",
+    "importance": "normal",
+    "description": "A foundation model fine-tuned on retinal photographs from 71,343 UK Biobank participants predicts age with a 2.85-year mean error, and the gap between predicted and actual age tracks cardiometabolic, cognitive and mortality outcomes.",
+    "url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images"
+  },
+  {
+    "title": "Older epigenetic age tracked faster memory decline in 300 patients",
+    "source": "longevitydocs",
+    "date": "2026-12-14",
+    "category": "Research",
+    "importance": "normal",
+    "description": "In a Singapore memory-clinic cohort followed for about three years, six of nine blood methylation clocks tracked memory loss and hippocampal shrinkage, while DunedinPACE did not.",
+    "url": "https://news.longevitydocs.org/research/epigenetic-clocks-memory-decline-hippocampal-atrophy-singapore-memory-clinic-aging-cell-2026"
+  },
+  {
+    "title": "FDA approves Lilly's Foundayo pill for type 2 diabetes",
+    "source": "longevitydocs",
+    "date": "2026-12-14",
+    "category": "Biotech",
+    "importance": "high",
+    "description": "The once-daily oral GLP-1, already approved for weight management in April, lowered A1C by up to 1.9 percentage points across five phase 3 trials and has no food or water rules.",
+    "url": "https://news.longevitydocs.org/therapeutics/fda-approves-lilly-foundayo-orforglipron-oral-glp-1-type-2-diabetes-achieve-2026"
+  },
+  {
+    "title": "Voyager drops tau antibody that cut spinal fluid tau but not tau PET",
+    "source": "longevitydocs",
+    "date": "2026-12-14",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "VY7523 was well tolerated in 56 people with early Alzheimer's and lowered spinal-fluid tau by more than 70%, but did not slow tau accumulation on brain PET scans.",
+    "url": "https://news.longevitydocs.org/therapeutics/voyager-vy7523-anti-tau-antibody-alzheimers-mad-tau-pet-missed-discontinued-2026"
+  },
+  {
+    "title": "Plant-based diet quality, not processing, tracked with heart risk",
+    "source": "longevitydocs",
+    "date": "2026-12-14",
+    "category": "Protocols",
+    "importance": "normal",
+    "description": "Across 203,275 US adults in three Harvard cohorts, a healthy plant-based diet was linked to lower cardiovascular risk whether or not its foods were ultra-processed. The findings are observational.",
+    "url": "https://news.longevitydocs.org/research/plant-based-diet-quality-ultra-processed-food-cardiovascular-diabetes-mortality-nhs-hpfs-eur-heart-j-2026"
+  },
+  {
+    "title": "GigaHealth launches lab-guided longevity telehealth platform",
+    "source": "PR Newswire",
+    "date": "2026-12-14",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "The Los Angeles company pairs a 90+ biomarker blood panel through Quest Diagnostics with clinician-reviewed care; first orders start at $199 and include a biological age estimate.",
+    "url": "https://prnewswire.com/news-releases/gigahealth-launches-data-driven-longevity-platform-starting-with-lab-guided-telehealth-care-302966059.html"
+  },
+  {
+    "title": "Apple Health gets a major makeover with AI insights and a new Health Age feature",
+    "source": "Digital Trends",
+    "date": "2026-12-14",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "The redesigned Health app in iOS 27.3 adds AI-driven insights and a Longevity tab that tracks long-term trends and introduces a Health Age metric tied to daily habits and health indicators.",
+    "url": "https://digitaltrends.com/phones/apple-health-app-redesign-health-age-ai-insights"
+  },
+  {
+    "title": "NIH trial will test semaglutide for long COVID in up to 774 people",
+    "source": "longevitydocs",
+    "date": "2026-12-12",
+    "category": "Clinical Trials",
+    "importance": "normal",
+    "description": "Tame LC is a six-month, placebo-controlled phase 2b trial for people aged 12 to 70, run under NIH's RECOVER-TLC program with drug supplied by Novo Nordisk. Long COVID has no FDA-approved treatment.",
+    "url": "https://news.longevitydocs.org/therapeutics/tame-lc-semaglutide-long-covid-phase-2b-nih-niaid-recover-tlc-novo-nordisk-2026"
+  },
+  {
+    "title": "The 2026 ACC/AHA prevention guideline in 10 take-home messages",
+    "source": "longevitydocs",
+    "date": "2026-12-12",
+    "category": "Protocols",
+    "importance": "normal",
+    "description": "A summary of the new primary prevention guideline, which takes a life-course approach and uses the PREVENT risk equations, risk enhancers and coronary calcium scoring.",
+    "url": "https://news.longevitydocs.org/clinical/acc-aha-2026-primary-prevention-guideline-10-take-home-messages-prevent-life-course"
+  },
+  {
+    "title": "Blocking Inflammation Improves Amyloid Clearance in Mice",
+    "source": "Lifespan.io",
+    "date": "2026-12-11",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Activating the cGAS-STING pathway in microglia impaired their ability to engulf amyloid plaques, while blocking it improved memory in mice.",
+    "url": "https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/"
+  },
+  {
+    "title": "STING Deficiency Extends Median Lifespan in Mice",
+    "source": "Fight Aging!",
+    "date": "2026-12-11",
+    "category": "Research",
+    "importance": "normal",
+    "description": "STING-deficient mice lived roughly 10% longer at the median with less age-related liver pathology and inflammation; the author cautions that suppressing STING may not suit humans, who face greater infection risk.",
+    "url": "https://www.fightaging.org/archives/2026/12/sting-deficiency-extends-median-lifespan-in-mice"
+  },
+  {
+    "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
+    "source": "ScienceDaily",
+    "date": "2026-12-11",
+    "category": "Research",
+    "importance": "normal",
+    "description": "UC San Diego researchers report an experimental compound, NO-Cbi, that strengthened bone and reduced signs of cellular aging in elderly mice and in bone-building cells; the work appeared Dec 9 in Bone Research.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+  },
+  {
+    "title": "Routine-lab biological age predicted 30-day surgical deaths in 3.2 million",
+    "source": "longevitydocs",
+    "date": "2026-12-11",
+    "category": "Research",
+    "importance": "normal",
+    "description": "A lab-derived biological age score beat chronological age and a frailty index for predicting 30-day postoperative mortality, but added little once full clinical data were in the model.",
+    "url": "https://news.longevitydocs.org/diagnostics/blood-based-biological-age-30-day-postoperative-mortality-3-2-million-surgical-patients-geroscience-2026"
+  },
+  {
+    "title": "Humanaut promises a 10-year drop in biological age or a refund",
+    "source": "longevitydocs",
+    "date": "2026-12-11",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "Humanaut Health sells a $2,999 annual membership that scores members with the PhenoAge clock and ties its guarantee to hitting daily targets 20 days a month.",
+    "url": "https://news.longevitydocs.org/business/humanaut-health-path-rewards-membership-biological-age-guarantee-phenoage-2026"
+  },
+  {
+    "title": "A Promising Target for Preserving Hearing",
+    "source": "Lifespan.io",
+    "date": "2026-12-10",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers found the heat shock protein Hspa13 harms two distinct cell populations and drives hearing loss in one mouse strain, pointing to a possible target for preserving hearing.",
+    "url": "https://lifespan.io/a-promising-target-for-preserving-hearing/"
+  },
+  {
+    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+    "source": "ScienceDaily",
+    "date": "2026-12-10",
+    "category": "Protocols",
+    "importance": "normal",
+    "description": "An observational study reported by BMJ Group linked cooking a meal from scratch weekly to roughly 25% lower dementia risk in older adults, with a larger association among people with limited cooking skills.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
+  },
+  {
+    "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+    "source": "ScienceDaily",
+    "date": "2026-12-09",
+    "category": "Research",
+    "importance": "normal",
+    "description": "An experimental senolytic, ABT-263 (navitoclax), improved wound healing in older skin by eliminating damaged cells that accumulate over a lifetime, according to the research described.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm"
+  },
+  {
+    "title": "Clinical Trials Targeting Hallmarks of Aging",
+    "source": "Lifespan.io",
+    "date": "2026-12-09",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "A review counted 193 trials of 131 agents as of Jan 1, 2026; most were early phase and aimed at age-related diseases, with only a minority explicitly designed to test the geroscience hypothesis.",
+    "url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/"
+  },
+  {
+    "title": "Retatrutide beat Zepbound head-to-head in Lilly's TRIUMPH-5 topline",
+    "source": "longevitydocs",
+    "date": "2026-12-09",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "In 863 adults with a BMI of 35 or higher, weight fell 25.7% on retatrutide and 20.3% on Zepbound at 80 weeks; stopping for side effects was about twice as common on retatrutide.",
+    "url": "https://news.longevitydocs.org/therapeutics/retatrutide-vs-zepbound-tirzepatide-triumph-5-phase-3-head-to-head-topline-2026"
+  },
+  {
+    "title": "Preprint RCT: NR, fasting or exercise did not lower IL-6",
+    "source": "longevitydocs",
+    "date": "2026-12-09",
+    "category": "Clinical Trials",
+    "importance": "normal",
+    "description": "In 80 adults over 65, 12 weeks of nicotinamide riboside raised NAD+ and time-restricted eating cut trunk fat, but no arm changed the primary inflammation outcome.",
+    "url": "https://news.longevitydocs.org/research/slow-age-trial-nicotinamide-riboside-time-restricted-eating-exercise-il-6-older-adults-preprint-2026"
+  },
+  {
+    "title": "Epana launches with $118 million for AI-guided autoimmune drugs",
+    "source": "longevitydocs",
+    "date": "2026-12-09",
+    "category": "Funding",
+    "importance": "high",
+    "description": "Epana debuted with $118 million to develop AI-guided precision medicines for autoimmune disease.",
+    "url": "https://news.longevitydocs.org/business/epana-118-million-launch-eli-lilly-gaia-immune-atlas-autoimmune-precision-medicines-2026"
+  },
+  {
+    "title": "\"Zombie cells\" reveal a hidden weakness that could help fight aging",
+    "source": "ScienceDaily",
     "date": "2026-12-08",
     "category": "Research",
     "importance": "normal",
-    "description": "Axons connecting neurons in the peripheral nervous system can be very long indeed relative to the main body of the cell they are a part of. Thus some of the normal processes taking place in a cell have to occur in axons in addition to the main body of the cell. This distribution…",
-    "url": "https://www.fightaging.org/archives/2026/12/aged-peripheral-neurons-exhibit-impaired-axonal-translation/",
-    "top_development": false
+    "description": "Researchers report that senescent cells are considerably more vulnerable to ferroptosis, a form of cell death, and can spread that vulnerability to neighboring cells, pointing to a possible drug target.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm"
   },
   {
     "title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
     "source": "Lifespan.io",
     "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "A few years after leaving the University of Washington, Dr. Matt Kaeberlein remains a towering figure in geroscience. Best known for co-founding the Dog Aging Project, he is still passionate about companion animal longevity, for […]",
-    "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
-    "top_development": false
-  },
-  {
-    "title": "Protein damage and knowing when to fold",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
     "category": "Industry",
     "importance": "normal",
-    "description": "OxiProteomics CEO Dr Martin Baraibar on how measuring protein carbonylation could help developers back winners – and drop losers – sooner. Drug development has always been a game of attrition, and the trick is to lose early. A candidate shelved after a few weeks of cell work…",
-    "url": "https://longevity.technology/news/protein-damage-and-knowing-when-to-fold/",
-    "top_development": false
-  },
-  {
-    "title": "Why longevity drugs will struggle with payers – and how to fix it",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Antonia Panayi on why regulators and insurers ask different questions – and why aging biotechs need answers for both from the outset. A child born in America in 1926, less than a decade after World War I, could expect to live to about 57 [1]. Her great- granddaughter, born in…",
-    "url": "https://longevity.technology/news/why-longevity-drugs-will-struggle-with-payers-and-how-to-fix-it/",
-    "top_development": false
-  },
-  {
-    "title": "NICE backs Wegovy for serious fatty liver disease",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Around 64,000 people could start weekly semaglutide for MASH on the NHS in year one, with eligibility set by liver damage rather than BMI. “Living with MASH can be exhausting. The fatigue can feel like permanent jet lag, and it can make working, exercising or even preparing food…",
-    "url": "https://longevity.technology/news/nice-backs-wegovy-for-serious-fatty-liver-disease/",
-    "top_development": false
-  },
-  {
-    "title": "Korean biotech eyes hereditary obesity with RNA editing",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
-    "category": "Biotech",
-    "importance": "normal",
-    "description": "Cancer trials show the RNA-swapping tool works in people, Rznomics says; rare inherited obesity sits next on a 200-disease list. A South Korean RNA company is about to set up shop inside Eli Lilly’s incubator in San Diego. Rznomics says its research center there begins full…",
-    "url": "https://longevity.technology/news/korean-biotech-eyes-hereditary-obesity-with-rna-editing/",
-    "top_development": false
-  },
-  {
-    "title": "1. XellSmart wins FDA breakthrough designation for Parkinson’s cell therapy",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
-    "category": "Biotech",
-    "importance": "high",
-    "description": "XellSmart Biopharmaceutical announced that the U.S. Food and Drug Administration granted Regenerative Medicine Advanced Therapy designation to XS411, an off-the-shelf, HLA-matching-free, allogeneic induced pluripotent stem cell-derived dopaminergic neural progenitor cell…",
-    "url": "https://longevity.technology/news/1-xellsmart-wins-fda-breakthrough-designation-for-parkinsons-cell-therapy/",
-    "top_development": true
-  },
-  {
-    "title": "Kernel launches Flow 2e headset for multimodal brain data",
-    "source": "Longevity.Technology",
-    "date": "2026-12-08",
-    "category": "Industry",
-    "importance": "normal",
-    "description": "Kernel unveiled Flow 2e, a wearable noninvasive headset that simultaneously records electrical activity and changes in blood oxygenation by combining time-domain functional near-infrared spectroscopy with 30 EEG electrodes. The post Kernel launches Flow 2e headset for multimodal…",
-    "url": "https://longevity.technology/news/kernel-launches-flow-2e-headset-for-multimodal-brain-data/",
-    "top_development": false
-  },
-  {
-    "title": "People with dementia who carry extra weight may live longer",
-    "source": "ScienceDaily",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-    "top_development": false
-  },
-  {
-    "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer’s Treatment",
-    "source": "GEN",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "high",
-    "description": "Researchers demonstrated that iPSC-derived pericytes have similar molecular machinery to cultured primary human brain pericytes, with mouse studies indicating that autologous iPSC-PCs may in the future be developed as cell therapies for neurological disorders conditions…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
-    "top_development": true
-  },
-  {
-    "title": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
-    "source": "Fight Aging!",
-    "date": "2026-12-07",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Once one steps out of that part of the Alzheimer's disease community focused completely on amyloid-β or tau aggregation to the exclusion of other mechanisms, one finds a lot of support for the concept of neurodegenerative disease driven by accelerating feedback loops that…",
-    "url": "https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies/",
-    "top_development": false
-  },
-  {
-    "title": "A Review of What is Known and Unknown in the Relationship Between Physical Activity and Aging",
-    "source": "Fight Aging!",
-    "date": "2026-12-07",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Physical activity and physical fitness are good for long-term health; this much is straightforward and evident. Most of us do not exercise enough and are less physically fit than we might be, judging by what is known of the dose-response curve for physical activity. At the…",
-    "url": "https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging/",
-    "top_development": false
-  },
-  {
-    "title": "Mechanosensing by Bone Tissue Acts to Slow Aging in Mice",
-    "source": "Fight Aging!",
-    "date": "2026-12-07",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Bone can sense force, and this mechanosensing leads to changes in the behavior of various cell populations. This is why placing load on bone, achieved in the course of conducting a number of forms of exercise, can act to reduce the age-related loss of bone mineral density that…",
-    "url": "https://www.fightaging.org/archives/2026/12/mechanosensing-by-bone-tissue-acts-to-slow-aging-in-mice/",
-    "top_development": false
+    "description": "An interview with geroscientist Matt Kaeberlein covering the Dog Aging Project, FDA and right-to-try policy, and strategies for advancing longevity therapies.",
+    "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/"
   },
   {
     "title": "A Telomere-Focused Approach to Arthritis",
@@ -155,228 +289,16 @@
     "date": "2026-12-07",
     "category": "Research",
     "importance": "normal",
-    "description": "Researchers have found that lengthening telomeres through increasing TERT fights osteoarthritis in cells and a mouse model. Oxidative stress in a hypoxic environment Despite […]",
-    "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis/",
-    "top_development": false
+    "description": "Lengthening telomeres by increasing TERT counteracted osteoarthritis in cells and in a mouse model.",
+    "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis/"
   },
   {
-    "title": "Eos takes aging’s measure in a single blood draw",
-    "source": "Longevity.Technology",
+    "title": "NeuraNova raises $3.6M after FDA clears its STEDI brain scanner",
+    "source": "longevitydocs",
     "date": "2026-12-07",
-    "category": "Research",
+    "category": "Funding",
     "importance": "normal",
-    "description": "Eos SENOLYTIX unveils SENESCORE at Stanford, combining senescent T cells with mitochondrial readouts to track what its drugs target. Most biological age tests read aging from a single source: the methylation marks scattered across the genome. Eos SENOLYTIX has gone looking…",
-    "url": "https://longevity.technology/news/eos-takes-agings-measure-in-a-single-blood-draw/",
-    "top_development": false
-  },
-  {
-    "title": "Generation Lab says ‘systemic reset’ for aging is coming",
-    "source": "Longevity.Technology",
-    "date": "2026-12-07",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "Generation Lab says a combination of two FDA-approved drugs could reset aging body-wide, and it aims to start at Phase 2. For most of this week’s Longevity.Technology UNLOCKED episode, Alina Su and Dr Irina Conboy walked Phil Newman through the science of measuring aging. Then…",
-    "url": "https://longevity.technology/news/generation-lab-says-systemic-reset-for-aging-is-coming/",
-    "top_development": true
-  },
-  {
-    "title": "Oral GLP-1 pill heads for 2028 readout as costs triple",
-    "source": "Longevity.Technology",
-    "date": "2026-12-07",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "A daily pill cut body weight by up to 16.2% in a long follow-up. Now up to 4,700 volunteers will test it against placebo. Structure Therapeutics now has two large trials running at once, and its latest quarterly report shows what that costs. The San Francisco-based company…",
-    "url": "https://longevity.technology/news/oral-glp-1-pill-heads-for-2028-readout-as-costs-triple/",
-    "top_development": true
-  },
-  {
-    "title": "Ancient viral DNA targeted in diabetic mice",
-    "source": "Longevity.Technology",
-    "date": "2026-12-07",
-    "category": "Research",
-    "importance": "normal",
-    "description": "An immunotherapy aimed at a retrovirus buried in the genome improved glucose control in a mouse model of type 2 diabetes. Buried in the human genome are ancient viral sequences, leftovers from infections long past. A team in Copenhagen has now asked whether the immune system can…",
-    "url": "https://longevity.technology/news/ancient-viral-dna-targeted-in-diabetic-mice/",
-    "top_development": false
-  },
-  {
-    "title": "Mercury Bio taps Mayo Clinic expertise for Parkinson’s and Alzheimer’s",
-    "source": "Longevity.Technology",
-    "date": "2026-12-07",
-    "category": "Industry",
-    "importance": "high",
-    "description": "Mercury Bio has entered into a know-how agreement with Mayo Clinic to support its Parkinson’s disease and Alzheimer’s disease programs. The post Mercury Bio taps Mayo Clinic expertise for Parkinson’s and Alzheimer’s appeared first on Longevity.Technology.",
-    "url": "https://longevity.technology/news/mercury-bio-taps-mayo-clinic-expertise-for-parkinsons-and-alzheimers/",
-    "top_development": false
-  },
-  {
-    "title": "Annovis publishes phase 3 data showing buntanetap benefit",
-    "source": "Longevity.Technology",
-    "date": "2026-12-07",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "Annovis published Phase 3 results for buntanetap in Parkinson’s disease. The post Annovis publishes phase 3 data showing buntanetap benefit appeared first on Longevity.Technology.",
-    "url": "https://longevity.technology/news/annovis-publishes-phase-3-data-showing-buntanetap-benefit/",
-    "top_development": false
-  },
-  {
-    "title": "New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form",
-    "source": "GEN",
-    "date": "2026-12-07",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have developed Flamingo, a portable, affordable, and customizable microscope that makes advanced 3D biological imaging more accessible, enabling global collaboration and new discoveries across diverse fields of biology. The post New Microscope, Flamingo, Delivers…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/",
-    "top_development": false
-  },
-  {
-    "title": "Mammalian Heart Muscle is Poorly Regenerative Because it is Constantly Active",
-    "source": "Fight Aging!",
-    "date": "2026-12-04",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Why is mammalian heart muscle one of the least regenerative tissues in the body? That the heart scars and weakens when damaged is one of the contributing factors making cardiovascular disease the leading cause of human mortality. One possibility is that more proficient…",
-    "url": "https://www.fightaging.org/archives/2026/12/mammalian-heart-muscle-is-poorly-regenerative-because-it-is-constantly-active/",
-    "top_development": false
-  },
-  {
-    "title": "An Engineered Protein Reduces a Point of Structural Failure in Aged Oocytes",
-    "source": "Fight Aging!",
-    "date": "2026-12-04",
-    "category": "Research",
-    "importance": "normal",
-    "description": "One of the reasons why oocytes fail to progress successfully to embryogenesis in older mammals is that a protein complex known as cohesin is lost over time. Cohesin is important in the structural control of chromosomes, particularly during the specialized form of cell division…",
-    "url": "https://www.fightaging.org/archives/2026/12/an-engineered-protein-reduces-a-point-of-structural-failure-in-aged-oocytes/",
-    "top_development": false
-  },
-  {
-    "title": "BACE1 Contributes to Cerebral Small Vessel Disease",
-    "source": "Fight Aging!",
-    "date": "2026-12-04",
-    "category": "Research",
-    "importance": "normal",
-    "description": "BACE1 is linked to Alzheimer's disease because it is involved in generating amyloid-β peptides, and various attempts at therapy for that condition have have targeted BACE1 and its interactions. Here, researchers report on a completely different mechanism by which BACE1…",
-    "url": "https://www.fightaging.org/archives/2026/12/bace1-contributes-to-cerebral-small-vessel-disease/",
-    "top_development": false
-  },
-  {
-    "title": "Exercise Stimulates Vagus Nerve Activity in Mice",
-    "source": "Lifespan.io",
-    "date": "2026-12-04",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "A new study suggests that regular exercise leads to changes in the vagus nerve. This might explain some of the beneficial effects of physical activity, […]",
-    "url": "https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/",
-    "top_development": false
-  },
-  {
-    "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-    "source": "ScienceDaily",
-    "date": "2026-12-04",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-    "top_development": false
-  },
-  {
-    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
-    "source": "ScienceDaily",
-    "date": "2026-12-04",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal…",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
-    "top_development": false
-  },
-  {
-    "title": "Dogs and People Age in Similar Ways",
-    "source": "Lifespan.io",
-    "date": "2026-12-03",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have determined that the biological pathways that characterize canine aging have notable similarities to human ones. Choosing the right research animals By far, the most common animal used in aging research is the mouse, and the precursors […]",
-    "url": "https://lifespan.io/dogs-and-people-age-in-similar-ways/",
-    "top_development": false
-  },
-  {
-    "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-    "source": "ScienceDaily",
-    "date": "2026-12-03",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
-    "top_development": false
-  },
-  {
-    "title": "Dylan Livingston on Lobbying for Longevity",
-    "source": "Lifespan.io",
-    "date": "2026-12-02",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Nothing in the longevity field is easy: the science moves slowly, the regulations don’t fit, and the money is far from plentiful. Lobbying for longevity in the halls of power is no exception. Yet, Dylan […]",
-    "url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
-    "top_development": false
-  },
-  {
-    "title": "Rejuvenation Roundup November 2026",
-    "source": "Lifespan.io",
-    "date": "2026-12-01",
-    "category": "Research",
-    "importance": "normal",
-    "description": "In the United States, the turkey’s been eaten and everyone’s gone home, but the metabolic consequences remain. Here’s what work has been done against aging in November. Interviews James Peyer on Turning Aging Biology Into Medicine: James Peyer, […]",
-    "url": "https://lifespan.io/rejuvenation-roundup-november-2026/",
-    "top_development": false
-  },
-  {
-    "title": "The Future of Longevity Is Ours to Shape",
-    "source": "Lifespan.io",
-    "date": "2026-12-01",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The Future of Longevity Is Ours to Shape As we return from Thanksgiving, I’m filled with gratitude for my family, for the friends I’ve made along this journey, and for […]",
-    "url": "https://lifespan.io/the-future-of-longevity-is-ours-to-shape/",
-    "top_development": false
-  },
-  {
-    "title": "Preventing Blindness by Targeting Inflammation",
-    "source": "Lifespan.io",
-    "date": "2026-11-30",
-    "category": "Research",
-    "importance": "normal",
-    "description": "In a mouse model, researchers have discovered how uveitis, a common source of blindness, is caused by an inflammatory cytokine in the eye. Where inflammation must […]",
-    "url": "https://lifespan.io/preventing-blindness-by-targeting-inflammation/",
-    "top_development": false
-  },
-  {
-    "title": "An open benchmark and language models for AI in aging biology",
-    "source": "Cell",
-    "date": "2026-09-17",
-    "category": "Research",
-    "importance": "high",
-    "description": "Insilico Medicine researchers tested 18 leading AI models on LongevityBench, 17 aging-biology tasks built from real clinical, DNA-methylation, gene-expression and blood-protein data. No general model won outright, and small models trained on aging data (0.6B-9B parameters) took the top three spots. Benchmark, models and tools are open.",
-    "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)00999-2",
-    "top_development": true
-  },
-  {
-    "title": "Japan approves the first iPS cell therapies: Amchepry for Parkinson's and ReHeart for heart failure",
-    "source": "GxP News",
-    "date": "2026-03-06",
-    "category": "Biotech",
-    "importance": "high",
-    "description": "Japan's health ministry granted conditional, time-limited approval to Sumitomo Pharma's Amchepry (Parkinson's disease) and Cuorips' ReHeart (severe heart failure), the world's first approved products made from induced pluripotent stem cells. Both use donor cells; the first commercial transplant took place at Kyoto University Hospital in October 2026.",
-    "url": "https://gxpnews.net/en/2026/03/japan-grants-worlds-first-approval-for-ips-cell-based-therapy-to-treat-parkinsons-disease/",
-    "top_development": false
-  },
-  {
-    "title": "Rejuvenation of Senescent Cells, In Vitro and In Vivo, by Low-Frequency Ultrasound",
-    "source": "Aging Cell",
-    "date": "2025-03-03",
-    "category": "Research",
-    "importance": "high",
-    "description": "University of Texas researchers report that low-frequency ultrasound (about 32 kHz, delivered through water) made senescent cells resume dividing without killing them, and improved physical performance in old mice. A small human trial in adults 70 and older is under way at UT Health San Antonio.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12151899/",
-    "top_development": false
+    "description": "NeuraNova raised $3.6 million in a convertible note following FDA 510(k) clearance of its helmet-shaped STEDI bioimpedance scanner.",
+    "url": "https://news.longevitydocs.org/business/neuranova-3-6-million-convertible-note-stedi-bioimpedance-helmet-fda-510k-k253840-cerebral-fluid-asymmetry-2026"
   }
 ]
