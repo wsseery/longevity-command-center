@@ -110,6 +110,12 @@
   force = true
 
 [[redirects]]
+  from = "/flowfreqs.html"
+  to = "/flowfreqs"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/nutrition.html"
   to = "/nutrition"
   status = 301
