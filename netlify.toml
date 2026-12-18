@@ -222,3 +222,15 @@
   to = "/blog-longevity-on-a-budget"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/blog-2027-resolutions-evidence.html"
+  to = "/blog-2027-resolutions-evidence"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog-dry-january-evidence.html"
+  to = "/blog-dry-january-evidence"
+  status = 301
+  force = true
