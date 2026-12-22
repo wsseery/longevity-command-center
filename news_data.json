@@ -1,32 +1,322 @@
 [
   {
-    "title": "Pericyte Cell Therapy Repairs the Blood-Brain Barrier in a Mouse Model of Pericyte Deficiency",
+    "title": "FGF1 and SIRT1 Gene Therapies Improve Health in Aged Mice",
     "source": "Fight Aging!",
-    "date": "2026-12-15",
+    "date": "2026-12-22",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Obesity and consequent diabetes are harmful to long term health. The prevalence of human obesity, and the economics of provision of medical services to obese individuals, has prompted the organizers of many research programs that might be useful in other contexts to shift their…",
+    "url": "https://www.fightaging.org/archives/2026/12/fgf1-and-sirt1-gene-therapies-improve-health-in-aged-mice/",
+    "top_development": false
+  },
+  {
+    "title": "Details on UNITY Biotechnology's Failed ASPIRE Trial for Macular Degeneration",
+    "source": "Fight Aging!",
+    "date": "2026-12-22",
+    "category": "Funding",
+    "importance": "high",
+    "description": "UNITY Biotechnology was the first senolytics company to raise sufficient funding to conduct clinical trials in the clearance of senescent cells from aged tissues. Insofar as there is a consensus on why their trials failed to achieve sufficient improvement in disease parameters…",
+    "url": "https://www.fightaging.org/archives/2026/12/details-on-unity-biotechnologys-failed-aspire-trial-for-macular-degeneration/",
+    "top_development": true
+  },
+  {
+    "title": "Suppression of Myeloid Bias as a Contributing Mechanism in the Long Term Benefits of a Ketogenic Diet",
+    "source": "Fight Aging!",
+    "date": "2026-12-22",
+    "category": "Protocols",
+    "importance": "normal",
+    "description": "A long term ketogenic diet modestly extends life in mice, and some of the mechanisms involved are thought to overlap with those of the beneficial response to calorie restriction. One of the issues that arises in the aging immune system is a growing bias in hematopoietic cells in…",
+    "url": "https://www.fightaging.org/archives/2026/12/suppression-of-myeloid-bias-as-a-contributing-mechanism-in-the-long-term-benefits-of-a-ketogenic-diet/",
+    "top_development": false
+  },
+  {
+    "title": "Derya Unutmaz on How AI Will Defeat Aging",
+    "source": "Lifespan.io",
+    "date": "2026-12-22",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Derya Unutmaz, M.D., a professor at the famed Jackson Laboratory with a long and fruitful career in immunology, has recently become something of an internet sensation due […]",
+    "url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
+    "top_development": false
+  },
+  {
+    "title": "What a longevity gene gains in translation",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Buck Institute team links APOE2’s Alzheimer’s protection to a protein-building factor that can calm overconnected APOE4 neurons. Alzheimer’s genetics tends to dwell on misfortune. APOE4, the strongest genetic risk factor for the late-onset form of the disease, has had decades of…",
+    "url": "https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/",
+    "top_development": false
+  },
+  {
+    "title": "Dubai’s longevity regulator wants the evidence behind the advert",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Research",
+    "importance": "high",
+    "description": "A framework and a sandbox arrive in Q1 2027 – and longevity marketing claims in Dubai will need scientific evidence behind them. What it bills as the world’s first dedicated longevity regulator is about to start regulating. The Dubai Longevity Authority (DLA) has announced that…",
+    "url": "https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/",
+    "top_development": true
+  },
+  {
+    "title": "BioAge’s pill quells inflammation – now it has to pick its battles",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "All three doses of BGE-102 hit their Phase 2 target, but the heart trial the study was meant to inform is on pause. Inflammation is easier to measure than to blame. It simmers away in the background of heart disease, diabetes and much else that arrives with age, and a simple…",
+    "url": "https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/",
+    "top_development": true
+  },
+  {
+    "title": "Enveda advances fourth AI-discovered drug into clinical testing",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "Enveda has received FDA clearance for its investigational drug ENV-096 and dosed the first participants in a Phase 1 clinical trial for alcohol-associated liver disease (ALD). The post Enveda advances fourth AI-discovered drug into clinical testing appeared first on…",
+    "url": "https://longevity.technology/news/enveda-advances-fourth-ai-discovered-drug-into-clinical-testing/",
+    "top_development": true
+  },
+  {
+    "title": "Jupiter secures $80m to develop antibody for autoimmune diseases",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Funding",
+    "importance": "high",
+    "description": "Jupiter Neurosciences has completed its acquisition of Vibes Therapeutics and secured an expected $80 million through an oversubscribed private placement to advance its autoimmune disease pipeline. The post Jupiter secures $80m to develop antibody for autoimmune diseases…",
+    "url": "https://longevity.technology/news/jupiter-secures-80m-to-develop-antibody-for-autoimmune-diseases/",
+    "top_development": true
+  },
+  {
+    "title": "Partex.AI expands into MENA with Altibbi acquisition",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "Partex.AI has acquired Altibbi, a digital health platform based in Jordan, expanding its presence in the Middle East and North Africa (MENA) and adding Arabic-language healthcare services to its portfolio. The post Partex.AI expands into MENA with Altibbi acquisition appeared…",
+    "url": "https://longevity.technology/news/partex-ai-expands-into-mena-with-altibbi-acquisition/",
+    "top_development": false
+  },
+  {
+    "title": "Sana begins clinical testing of stem cell therapy for type 1 diabetes",
+    "source": "Longevity.Technology",
+    "date": "2026-12-22",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "Sana Biotechnology has received FDA clearance to begin a Phase 1/2 clinical trial of SC451, an investigational stem cell-derived pancreatic islet therapy for type 1 diabetes. The company has also activated its first US clinical trial site, allowing patient enrollment to begin…",
+    "url": "https://longevity.technology/news/sana-begins-clinical-testing-of-stem-cell-therapy-for-type-1-diabetes/",
+    "top_development": false
+  },
+  {
+    "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+    "source": "ScienceDaily",
+    "date": "2026-12-22",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "top_development": false
+  },
+  {
+    "title": "cGAS-STING Inflammatory Signaling in Osteoarthritis",
+    "source": "Fight Aging!",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The mechanisms governing inflammation are complex and progress through many parallel systems of signaling and regulation. In the matter of the chronic, unresolved inflammation of aging, these inflammatory signaling pathways become maladaptively active. One can't simply block the…",
+    "url": "https://www.fightaging.org/archives/2026/12/cgas-sting-inflammatory-signaling-in-osteoarthritis/",
+    "top_development": false
+  },
+  {
+    "title": "A Representative Genetic Study of Centenarians",
+    "source": "Fight Aging!",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Any given genetic study of human longevity typically confirms one or more of the small number of longevity-associated genes that show up robustly in many studies, and additionally finds a range of other associations that cannot be replicated in other study populations. Those…",
+    "url": "https://www.fightaging.org/archives/2026/12/a-representative-genetic-study-of-centenarians/",
+    "top_development": false
+  },
+  {
+    "title": "Metabolites from the Aging Gut Microbiome Affect Gene Expression in the Brain",
+    "source": "Fight Aging!",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The microbial species making up the gut microbiome generates a broad range of metabolite products, many of which are necessary for tissue function, and some of which are harmful. As the composition of the gut microbiome changes with age, species generating harmful metabolites…",
+    "url": "https://www.fightaging.org/archives/2026/12/metabolites-from-the-aging-gut-microbiome-affect-gene-expression-in-the-brain/",
+    "top_development": false
+  },
+  {
+    "title": "Nucleolar Aging May Overwhelm Cells’ Protein Handling",
+    "source": "Lifespan.io",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers have found that the loss of cells’ ability to properly handle proteins may begin in the nucleolus, the part of the nucleus that builds protein-making machinery. A factory for factories The nucleolus, […]",
+    "url": "https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/",
+    "top_development": false
+  },
+  {
+    "title": "Longevity gets its own stage – and staging ground",
+    "source": "Longevity.Technology",
+    "date": "2026-12-21",
     "category": "Biotech",
     "importance": "normal",
-    "description": "Aging and age-related neurodegenerative conditions are characterized by the progressive dysfunction of the blood-brain barrier. Indeed, evidence suggests that leakage of the blood-brain barrier is an early feature in the progression of cognitive decline, inflammation of brain…",
-    "url": "https://www.fightaging.org/archives/2026/12/pericyte-cell-therapy-repairs-the-blood-brain-barrier-in-a-mouse-model-of-pericyte-deficiency/",
+    "description": "A few days at GITEX, one conclusion – the gap between longevity science and ambition is closing faster in the UAE than anywhere else. Longevity had its own stage at GITEX Global in Dubai this year. LIVX ran as a dedicated biotech and longevity program inside one of the largest…",
+    "url": "https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/",
     "top_development": false
   },
   {
-    "title": "Geographic Variation in Dog Longevity is Much the Same as for Humans",
-    "source": "Fight Aging!",
-    "date": "2026-12-15",
+    "title": "FibroBiologics reports early safety for diabetic wound therapy",
+    "source": "Longevity.Technology",
+    "date": "2026-12-21",
     "category": "Research",
     "importance": "normal",
-    "description": "The US-based Dog Aging Project has generated a sizable database for researchers to investigate in ways analogous to the work conducted using human epidemiological databases. Here, researchers note that regional variation in dog life expectancy correlates strongly with regional…",
-    "url": "https://www.fightaging.org/archives/2026/12/geographic-variation-in-dog-longevity-is-much-the-same-as-for-humans/",
+    "description": "FibroBiologics reports no adverse events so far from tiny cell clusters placed on foot ulcers that resisted other care. A sore on the bottom of a foot may sound small. For many people with diabetes, it isn’t. Damaged nerves can hide the injury, poor blood flow can starve it, and…",
+    "url": "https://longevity.technology/news/fibrobiologics-reports-early-safety-for-diabetic-wound-therapy/",
     "top_development": false
   },
   {
-    "title": "Chimeric Antigen Receptor T Cells for the Brain",
-    "source": "Fight Aging!",
-    "date": "2026-12-15",
+    "title": "nuBioAge takes longevity doctors back to class",
+    "source": "Longevity.Technology",
+    "date": "2026-12-21",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "nuBioAge’s CALM 2027 conference will tackle peptides, hormones, testing and the business of running a longevity clinic. Patients are arriving at clinics with big questions. They’ve heard about peptides on a podcast, worn a sensor for a month and perhaps paid for a test that…",
+    "url": "https://longevity.technology/news/nubioage-takes-longevity-doctors-back-to-class/",
+    "top_development": false
+  },
+  {
+    "title": "Serina reports early motor improvements with Parkinson’s drug",
+    "source": "Longevity.Technology",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "high",
+    "description": "Serina Therapeutics has reported preliminary positive findings from the first two cohorts of its Phase 1b study of SER-252, an investigational long-acting apomorphine therapy for advanced Parkinson’s disease. The post Serina reports early motor improvements with Parkinson’s drug…",
+    "url": "https://longevity.technology/news/serina-reports-early-motor-improvements-with-parkinsons-drug/",
+    "top_development": false
+  },
+  {
+    "title": "MetaVia reports additional liver fat reductions with DA-1726",
+    "source": "Longevity.Technology",
+    "date": "2026-12-21",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "MetaVia has reported additional positive findings from a Phase 1 trial of DA-1726, an investigational dual GLP-1 and glucagon receptor agonist, showing a statistically significant reduction in liver fat relative to placebo. The post MetaVia reports additional liver fat…",
+    "url": "https://longevity.technology/news/metavia-reports-additional-liver-fat-reductions-with-da-1726/",
+    "top_development": false
+  },
+  {
+    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+    "source": "ScienceDaily",
+    "date": "2026-12-21",
     "category": "Research",
     "importance": "normal",
-    "description": "T cells of the adaptive immune system attack targets based on what matches their complement of surface receptors. Engineering T cells to be equipped with receptors matching a desired target, chimeric antigen receptor (CAR) T cells, has proven to be quite effective against…",
-    "url": "https://www.fightaging.org/archives/2026/12/chimeric-antigen-receptor-t-cells-for-the-brain/",
+    "description": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    "top_development": false
+  },
+  {
+    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+    "source": "ScienceDaily",
+    "date": "2026-12-21",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+    "top_development": false
+  },
+  {
+    "title": "Can the Reverse Development of Jellyfish Shed Any Light on Rejuvenation?",
+    "source": "Fight Aging!",
+    "date": "2026-12-18",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The small jellyfish species Turritopsis dohrnii exhibits an unusual life cycle, in that individuals can reverse the normal process of development when the environment favors that strategy. Normally a jellyfish develops from an immature larval stage to a polyp colony stage. The…",
+    "url": "https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/",
+    "top_development": false
+  },
+  {
+    "title": "Sleep Apnea Causes Proteomic Shifts Associated with Accelerated Aging",
+    "source": "Fight Aging!",
+    "date": "2026-12-18",
+    "category": "Funding",
+    "importance": "high",
+    "description": "Epidemiological data strongly suggests that sleep apnea is harmful. One can theorize on a range of mechanisms as to why that is the case, such as disrupted clearance of metabolic waste from the brain, and raised levels of stress signaling, inflammation, and oxidative stress…",
+    "url": "https://www.fightaging.org/archives/2026/12/sleep-apnea-causes-proteomic-shifts-associated-with-accelerated-aging/",
+    "top_development": false
+  },
+  {
+    "title": "Modeling the Landscape of Late Life Rejuvenation in Nematode Worms",
+    "source": "Fight Aging!",
+    "date": "2026-12-18",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The Gero team's specialty is building data-driven models of aging and interventions that affect aging, and then theorizing on the features of those models to try to gain some insight into how best to approach the challenge of treating aging. You might recall their separation of…",
+    "url": "https://www.fightaging.org/archives/2026/12/modeling-the-landscape-of-late-life-rejuvenation-in-nematode-worms/",
+    "top_development": false
+  },
+  {
+    "title": "Richard Miller Has Seven Problems With Geroscience",
+    "source": "Lifespan.io",
+    "date": "2026-12-18",
+    "category": "Research",
+    "importance": "normal",
+    "description": "One of the scientists behind the Interventions Testing Program has published a sweeping critique of his field. Biological aging clocks, cellular senescence, and the Hallmarks of Aging […]",
+    "url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+    "top_development": false
+  },
+  {
+    "title": "AI could spot early signs of Alzheimer’s in under a minute",
+    "source": "ScienceDaily",
+    "date": "2026-12-18",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+    "top_development": false
+  },
+  {
+    "title": "Your voice may reveal how fast your brain and body are aging",
+    "source": "ScienceDaily",
+    "date": "2026-12-18",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "top_development": false
+  },
+  {
+    "title": "Reversing a Feedback Loop of Kidney Senescence",
+    "source": "Lifespan.io",
+    "date": "2026-12-17",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers have found that senescent cells and inflammatory macrophages aggravate one another, discovered ways to undo this process, and published their findings in Cell Reports. Senescence, macrophages, and kidney […]",
+    "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/",
+    "top_development": false
+  },
+  {
+    "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
+    "source": "GEN",
+    "date": "2026-12-17",
+    "category": "Industry",
+    "importance": "normal",
+    "description": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as aging blockbusters lose U.S. patent exclusivity. The post Q&A…",
+    "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
+    "top_development": false
+  },
+  {
+    "title": "The secret to a longer life may involve less protein, not fewer calories",
+    "source": "ScienceDaily",
+    "date": "2026-12-16",
+    "category": "Protocols",
+    "importance": "normal",
+    "description": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food…",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
     "top_development": false
   },
   {
@@ -35,7 +325,7 @@
     "date": "2026-12-15",
     "category": "Research",
     "importance": "normal",
-    "description": "A new study shows that TMAO, a microbial metabolite that becomes more abundant with age, affects how brain cells process RNA. This could help […]",
+    "description": "A new study shows that TMAO, a microbial metabolite that becomes more abundant with age, affects how brain cells process RNA. This could help explain its previously observed detrimental effects on cognition […]",
     "url": "https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/",
     "top_development": false
   },
@@ -50,243 +340,13 @@
     "top_development": false
   },
   {
-    "title": "Neural Organoids Reveal New Insights Into Rare Genetic Parkinsonism",
-    "source": "GEN",
-    "date": "2026-12-15",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "Researchers used patient-derived neural organoids to uncover disease mechanisms in DHDDS-related juvenile parkinsonism, identifying cellular changes and exploring NMN as a potential treatment now undergoing early clinical testing. The post Neural Organoids Reveal New Insights…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/neural-organoids-reveal-new-insights-into-rare-genetic-parkinsonism/",
-    "top_development": true
-  },
-  {
-    "title": "Mitochondrial Transfer from Macrophages as a Pathogenic Mechanism that Can Be Addressed",
-    "source": "Fight Aging!",
-    "date": "2026-12-14",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Hundreds of mitochondria in every cell work to generate chemical energy store molecules needed for cell activity. Dysfunctional mitochondria result in a dysfunctional cell; mitochondrial dysfunction is considered an important feature of aging. It is now well established that…",
-    "url": "https://www.fightaging.org/archives/2026/12/mitochondrial-transfer-from-macrophages-as-a-pathogenic-mechanism-that-can-be-addressed/",
-    "top_development": false
-  },
-  {
-    "title": "Elasticity of Cerebral Blood Vessels Correlates with Cardiovascular Health",
-    "source": "Fight Aging!",
-    "date": "2026-12-14",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Some imaging approaches can be used to determine the elasticity of blood vessels in response to the pulsing of blood flow. This measures some combination of (a) vessel stiffening as a result of processes such as calcification, cross-linking, and elastin degradation, (b) the…",
-    "url": "https://www.fightaging.org/archives/2026/12/elasticity-of-cerebral-blood-vessels-correlates-with-cardiovascular-health/",
-    "top_development": false
-  },
-  {
-    "title": "Another Aging Clock Based on Retinal Images",
-    "source": "Fight Aging!",
-    "date": "2026-12-14",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The structure of the retina changes with age in characteristic ways. Blood vessel density decreases, small areas of permanent damage arise, and these and other features can be readily imaged in fine detail. Any sufficiently complex set of data can be used to produce an aging…",
-    "url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/",
-    "top_development": false
-  },
-  {
     "title": "A Potential Molecular Reason Why Exercise Improves Memory",
     "source": "Lifespan.io",
     "date": "2026-12-14",
     "category": "Protocols",
     "importance": "normal",
-    "description": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer’s. […]",
+    "description": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer’s. Exercise is known to improve the brain Exercise and cognitive […]",
     "url": "https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/",
-    "top_development": false
-  },
-  {
-    "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
-    "source": "GEN",
-    "date": "2026-12-14",
-    "category": "Biotech",
-    "importance": "normal",
-    "description": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain aging and in common neurodegenerative diseases. The post Gut Microbiome Changes…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-preclinical-study/",
-    "top_development": false
-  },
-  {
-    "title": "STING Deficiency Extends Median Lifespan in Mice",
-    "source": "Fight Aging!",
-    "date": "2026-12-11",
-    "category": "Research",
-    "importance": "normal",
-    "description": "A variety of sensor mechanisms inside cells react to various unwanted circumstances by triggering the stimulator of interferon genes (STING), which induces inflammatory signaling. While a vital component of innate immunity, maladaptive activation of STING in aged tissues is an…",
-    "url": "https://www.fightaging.org/archives/2026/12/sting-deficiency-extends-median-lifespan-in-mice/",
-    "top_development": false
-  },
-  {
-    "title": "Fibroblast N-glycan Expression as a Basis for a Skin Biomarker of Aging",
-    "source": "Fight Aging!",
-    "date": "2026-12-11",
-    "category": "Research",
-    "importance": "normal",
-    "description": "There are any number of ways to produce biomarkers of aging, as very many measurable aspects of cellular biology and tissue function change with age. Here, for example, changing patterns of modifications to glycans in skin cells are shown to correlate with age. The challenge in…",
-    "url": "https://www.fightaging.org/archives/2026/12/fibroblast-n-glycan-expression-as-a-basis-for-a-skin-biomarker-of-aging/",
-    "top_development": false
-  },
-  {
-    "title": "Reviewing Approaches to Improve Autophagy to Slow Aging",
-    "source": "Fight Aging!",
-    "date": "2026-12-11",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "The practice of calorie restriction, reducing dietary calorie intake while still maintaining optimal intake of nutrients, is well demonstrated to slow aging and extend life in a range of species. Human studies have shown it to be beneficial to health. The present consensus is…",
-    "url": "https://www.fightaging.org/archives/2026/12/reviewing-approaches-to-improve-autophagy-to-slow-aging/",
-    "top_development": false
-  },
-  {
-    "title": "Blocking Inflammation Improves Amyloid Clearance in Mice",
-    "source": "Lifespan.io",
-    "date": "2026-12-11",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Scientists have found that activating the cGAS-STING pathway in microglia interferes with their ability to engulf amyloid plaques, while blocking it improves memory even late into the disease [1]. Microglia change the most The aggregation of […]",
-    "url": "https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/",
-    "top_development": false
-  },
-  {
-    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
-    "source": "ScienceDaily",
-    "date": "2026-12-11",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical challenges of cooking could offer…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
-    "top_development": false
-  },
-  {
-    "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
-    "source": "GEN",
-    "date": "2026-12-11",
-    "category": "Biotech",
-    "importance": "normal",
-    "description": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
-    "top_development": false
-  },
-  {
-    "title": "A Promising Target for Preserving Hearing",
-    "source": "Lifespan.io",
-    "date": "2026-12-10",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have discovered that the heat shock protein Hspa13 is responsible for harming two distinct populations of cells, causing hearing loss in one […]",
-    "url": "https://lifespan.io/a-promising-target-for-preserving-hearing/",
-    "top_development": false
-  },
-  {
-    "title": "Clinical Trials Targeting Hallmarks of Aging",
-    "source": "Lifespan.io",
-    "date": "2026-12-09",
-    "category": "Research",
-    "importance": "high",
-    "description": "In a recent review, the authors found that, as of January 1, 2026, 193 clinical trials were investigating 131 pharmacological and biological agents or products targeting at least one hallmark of aging […]",
-    "url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/",
-    "top_development": true
-  },
-  {
-    "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
-    "source": "ScienceDaily",
-    "date": "2026-12-09",
-    "category": "Research",
-    "importance": "high",
-    "description": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-    "top_development": true
-  },
-  {
-    "title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
-    "source": "Lifespan.io",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "A few years after leaving the University of Washington, Dr. Matt Kaeberlein remains a towering figure in geroscience. Best known for […]",
-    "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
-    "top_development": false
-  },
-  {
-    "title": "People with dementia who carry extra weight may live longer",
-    "source": "ScienceDaily",
-    "date": "2026-12-08",
-    "category": "Research",
-    "importance": "normal",
-    "description": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-    "top_development": false
-  },
-  {
-    "title": "A Telomere-Focused Approach to Arthritis",
-    "source": "Lifespan.io",
-    "date": "2026-12-07",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have found that lengthening telomeres through increasing TERT fights osteoarthritis in cells and a mouse model. Oxidative stress in a hypoxic environment Despite the fact that cartilage-building cells (chondrocytes) normally live in a […]",
-    "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis/",
-    "top_development": false
-  },
-  {
-    "title": "Exercise Stimulates Vagus Nerve Activity in Mice",
-    "source": "Lifespan.io",
-    "date": "2026-12-04",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "A new study suggests that regular exercise leads to changes in the vagus nerve. This might explain some of the beneficial effects of physical activity, including on the brain [1]. A vague understanding The vagus nerve […]",
-    "url": "https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/",
-    "top_development": false
-  },
-  {
-    "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-    "source": "ScienceDaily",
-    "date": "2026-12-04",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-    "top_development": false
-  },
-  {
-    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
-    "source": "ScienceDaily",
-    "date": "2026-12-04",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal…",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
-    "top_development": false
-  },
-  {
-    "title": "Dogs and People Age in Similar Ways",
-    "source": "Lifespan.io",
-    "date": "2026-12-03",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have determined that the biological pathways that characterize canine aging have notable similarities to human ones. Choosing the right research animals By far, the most common animal used in aging research is […]",
-    "url": "https://lifespan.io/dogs-and-people-age-in-similar-ways/",
-    "top_development": false
-  },
-  {
-    "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-    "source": "ScienceDaily",
-    "date": "2026-12-03",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
-    "top_development": false
-  },
-  {
-    "title": "Dylan Livingston on Lobbying for Longevity",
-    "source": "Lifespan.io",
-    "date": "2026-12-02",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Nothing in the longevity field is easy: the science moves slowly, the regulations don’t fit, and the money is far from plentiful. Lobbying for longevity in the halls of power is […]",
-    "url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
     "top_development": false
   },
   {
