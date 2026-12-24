@@ -206,6 +206,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog-biotech-hedge-funds.html"
+  to = "/blog-biotech-hedge-funds"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-publicly-traded-longevity-companies.html"
   to = "/blog-publicly-traded-longevity-companies"
   status = 301
