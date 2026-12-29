@@ -1,32 +1,242 @@
 [
   {
-    "title": "FGF1 and SIRT1 Gene Therapies Improve Health in Aged Mice",
+    "title": "A Conservative View of Cardiovascular Longevity Medicine",
     "source": "Fight Aging!",
-    "date": "2026-12-22",
-    "category": "Research",
+    "date": "2026-12-29",
+    "category": "Biotech",
     "importance": "normal",
-    "description": "Obesity and consequent diabetes are harmful to long term health. The prevalence of human obesity, and the economics of provision of medical services to obese individuals, has prompted the organizers of many research programs that might be useful in other contexts to shift their…",
-    "url": "https://www.fightaging.org/archives/2026/12/fgf1-and-sirt1-gene-therapies-improve-health-in-aged-mice/",
+    "description": "Even researchers sometimes lump all therapies that might affect aging into the one bucket of geroscience, despite the enormous differences in mechanisms, plausibility, quality of supporting evidence, and effect sizes in preclinical studies. For example: metformin (cannot reverse…",
+    "url": "https://www.fightaging.org/archives/2026/12/a-conservative-view-of-cardiovascular-longevity-medicine/",
     "top_development": false
   },
   {
-    "title": "Details on UNITY Biotechnology's Failed ASPIRE Trial for Macular Degeneration",
+    "title": "Methyltransferases Promote Dissolution and Clearance of α-synuclein Aggregates",
     "source": "Fight Aging!",
-    "date": "2026-12-22",
-    "category": "Funding",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "α-synuclein is one of a small number of proteins that can spread and form aggregates once it becomes misfolded. Misfolded α-synuclein can spread in a prion-like way through the nervous system, no matter where it originates in the body. Once this spread has reached the brain…",
+    "url": "https://www.fightaging.org/archives/2026/12/methyltransferases-promote-dissolution-and-clearance-of-%ce%b1-synuclein-aggregates/",
+    "top_development": false
+  },
+  {
+    "title": "Pot1a Upregulation May Improve Function in Aged Mesenchymal and Hematopoietic Stem Cells",
+    "source": "Fight Aging!",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Ways to improve the function of aged hematopoietic stem cells (such as via treatment with CASIN) have been demonstrated in animal studies to improve immune function and reduce the impact of aging. Hematopoietic cell populations reside in niches in bone marrow, and are…",
+    "url": "https://www.fightaging.org/archives/2026/12/pot1a-upregulation-may-improve-function-in-aged-mesenchymal-and-hematopoietic-stem-cells/",
+    "top_development": false
+  },
+  {
+    "title": "The year geroscience marked its own homework",
+    "source": "Longevity.Technology",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Human data, humbled clocks and one very old mouse – what this year’s research told us, and what it pointedly did not. Speedy has had a good December. By the middle of the month the Eos SENOLYTIX mouse was 175 weeks old, around 20 weeks past the reported maximum for his strain…",
+    "url": "https://longevity.technology/news/the-year-geroscience-marked-its-own-homework/",
+    "top_development": false
+  },
+  {
+    "title": "Serina’s early Parkinson’s shot buys hours of movement",
+    "source": "Longevity.Technology",
+    "date": "2026-12-29",
+    "category": "Clinical Trials",
     "importance": "high",
-    "description": "UNITY Biotechnology was the first senolytics company to raise sufficient funding to conduct clinical trials in the clearance of senescent cells from aged tissues. Insofar as there is a consensus on why their trials failed to achieve sufficient improvement in disease parameters…",
-    "url": "https://www.fightaging.org/archives/2026/12/details-on-unity-biotechnologys-failed-aspire-trial-for-macular-degeneration/",
+    "description": "Serina says 8 of 12 patients on a single SER-252 injection reached ‘ON,’ but the small study has not shown that the drug works. For many people with advanced Parkinson’s disease, the day is split in two. There are ‘ON’ periods, when the medicine works and movement comes more…",
+    "url": "https://longevity.technology/news/serinas-early-parkinsons-shot-buys-hours-of-movement/",
     "top_development": true
   },
   {
-    "title": "Suppression of Myeloid Bias as a Contributing Mechanism in the Long Term Benefits of a Ketogenic Diet",
-    "source": "Fight Aging!",
-    "date": "2026-12-22",
-    "category": "Protocols",
+    "title": "Leqembi autoinjector brings at-home Alzheimer’s treatment to China",
+    "source": "Longevity.Technology",
+    "date": "2026-12-29",
+    "category": "Industry",
     "importance": "normal",
-    "description": "A long term ketogenic diet modestly extends life in mice, and some of the mechanisms involved are thought to overlap with those of the beneficial response to calorie restriction. One of the issues that arises in the aging immune system is a growing bias in hematopoietic cells in…",
-    "url": "https://www.fightaging.org/archives/2026/12/suppression-of-myeloid-bias-as-a-contributing-mechanism-in-the-long-term-benefits-of-a-ketogenic-diet/",
+    "description": "Eisai and Biogen have launched a subcutaneous formulation of LEQEMBI (lecanemab) in China, introducing a once-weekly autoinjector option for people with mild cognitive impairment due to Alzheimer’s disease or mild Alzheimer’s dementia. The post Leqembi autoinjector brings…",
+    "url": "https://longevity.technology/news/leqembi-autoinjector-brings-at-home-alzheimers-treatment-to-china/",
+    "top_development": false
+  },
+  {
+    "title": "C2N blood test shows consistent Alzheimer’s biomarker performance",
+    "source": "Longevity.Technology",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "C2N Diagnostics’ PrecivityAD2 blood test demonstrated consistent performance in identifying amyloid pathology associated with Alzheimer’s disease across primary and specialist care settings, according to research published in JAMA Neurology. The post C2N blood test shows…",
+    "url": "https://longevity.technology/news/c2n-blood-test-shows-consistent-alzheimers-biomarker-performance/",
+    "top_development": false
+  },
+  {
+    "title": "Why everyday biomarker tracking hinges on lab standardization",
+    "source": "Longevity.Technology",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Designerly’s Cooper Adwin explains why continuous biomarker tracking is moving from executive clinics to everyday care. Longevity investors often frame the shift from premium offerings to mainstream practice through adoption curves. Programs that track biomarkers continuously…",
+    "url": "https://longevity.technology/news/why-everyday-biomarker-tracking-hinges-on-lab-standardization/",
+    "top_development": false
+  },
+  {
+    "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+    "source": "STAT News",
+    "date": "2026-12-29",
+    "category": "Research",
+    "importance": "normal",
+    "description": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+    "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+    "top_development": false
+  },
+  {
+    "title": "The Length of Later Life Spent Free from Dementia is Increasing",
+    "source": "Fight Aging!",
+    "date": "2026-12-28",
+    "category": "Research",
+    "importance": "normal",
+    "description": "We live in an era of a slow upward trend in life expectancy, something like 1 year gained in remaining life expectancy at age 60 per decade. That is accompanied, as one might expect, but an increase in time spent free from specific age-related diseases. Aging is a process of…",
+    "url": "https://www.fightaging.org/archives/2026/12/the-length-of-later-life-spent-free-from-dementia-is-increasing/",
+    "top_development": false
+  },
+  {
+    "title": "SIRT6 is Involved in Both DNA Repair and Suppression of LINE1 Transposons",
+    "source": "Fight Aging!",
+    "date": "2026-12-28",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Sirtuin 6 (SIRT6) is a target of interest for slowing aging; some groups are trying to develop therapies to upregulate SIRT6 activity. One of the mechanisms relates to improved DNA repair, but here researchers show that post-translational modification of SIRT6 switches its…",
+    "url": "https://www.fightaging.org/archives/2026/12/sirt6-is-involved-in-both-dna-repair-and-suppression-of-line1-transposons/",
+    "top_development": false
+  },
+  {
+    "title": "An Example of Particulate Air Pollution Correlating with Accelerated Biological Age Measures",
+    "source": "Fight Aging!",
+    "date": "2026-12-28",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The study here is one of a number to show that greater exposure to particulate air pollution correlates with accelerated biological age, as measured by some form of aging clock. There is good evidence for inflammatory mechanisms related to particulate interactions with tissues…",
+    "url": "https://www.fightaging.org/archives/2026/12/an-example-of-particulate-air-pollution-correlating-with-accelerated-biological-age-measures/",
+    "top_development": false
+  },
+  {
+    "title": "Eos takes its geropeptides to the public markets",
+    "source": "Longevity.Technology",
+    "date": "2026-12-28",
+    "category": "Funding",
+    "importance": "high",
+    "description": "Merger with Pulmatrix closes with $19 million raised, and the first human studies of PTC-2105 are planned in Australia for late 2027. Eos SENOLYTIX is now a public company. The Houston gerotherapeutics developer completed its merger with Nasdaq-listed Pulmatrix on Christmas Eve…",
+    "url": "https://longevity.technology/news/eos-takes-its-geropeptides-to-the-public-markets/",
+    "top_development": true
+  },
+  {
+    "title": "The deals that defined 2026",
+    "source": "Longevity.Technology",
+    "date": "2026-12-28",
+    "category": "Research",
+    "importance": "normal",
+    "description": "From AI drug hunters to smart rings, 2026’s buyers paid for new ways to tackle the problems that pile up as we age. Drug companies rarely walk into a boardroom and announce that they would like to buy some longevity. Aging is not something regulators currently approve a medicine…",
+    "url": "https://longevity.technology/news/the-deals-that-defined-2026/",
+    "top_development": false
+  },
+  {
+    "title": "MetaVia’s weight loss shot has its eye on the liver",
+    "source": "Longevity.Technology",
+    "date": "2026-12-28",
+    "category": "Biotech",
+    "importance": "normal",
+    "description": "MetaVia says DA-1726 cleared more liver fat than weight loss alone would predict, though the early data come from a very small group. The weight loss drug race has mostly been scored on the bathroom scale. MetaVia, a Nasdaq-listed company based in Cambridge, Massachusetts, is…",
+    "url": "https://longevity.technology/news/metavias-weight-loss-shot-has-its-eye-on-the-liver/",
+    "top_development": false
+  },
+  {
+    "title": "Annovis explores buntanetap combination for Alzheimer’s disease",
+    "source": "Longevity.Technology",
+    "date": "2026-12-28",
+    "category": "Biotech",
+    "importance": "normal",
+    "description": "Annovis Bio is exploring a combination of its investigational drug buntanetap and the approved diabetes treatment dulaglutide as a potential approach to Alzheimer’s disease, following positive preclinical findings from a collaboration with Columbia University. The post Annovis…",
+    "url": "https://longevity.technology/news/annovis-explores-buntanetap-combination-for-alzheimers-disease/",
+    "top_development": false
+  },
+  {
+    "title": "Weight loss drug market projected to exceed $108bn by 2030",
+    "source": "Longevity.Technology",
+    "date": "2026-12-28",
+    "category": "Industry",
+    "importance": "high",
+    "description": "The global weight loss drugs market is projected to grow from $29.92 billion in 2025 to $39.18 billion in 2026, before reaching $108.53 billion by 2030, according to research from ResearchAndMarkets.com. The post Weight loss drug market projected to exceed $108bn by 2030…",
+    "url": "https://longevity.technology/news/weight-loss-drug-market-projected-to-exceed-108bn-by-2030/",
+    "top_development": true
+  },
+  {
+    "title": "Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass",
+    "source": "Fight Aging!",
+    "date": "2026-12-25",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Aging clocks can be constructed from any sufficiently complex set of biological data that changes with age, given a large enough set of that data covering people across the full human life span. Machine learning tools can build algorithms from that data that will output a…",
+    "url": "https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass/",
+    "top_development": false
+  },
+  {
+    "title": "Reviewing the Contribution of the Aging Gut Microbiome to Sarcopenia",
+    "source": "Fight Aging!",
+    "date": "2026-12-25",
+    "category": "Research",
+    "importance": "high",
+    "description": "Sarcopenia is the name given to the later stages of age-related loss of muscle mass and strength, past the point at which it becomes a major factor in physical frailty. There are many, layered causes of sarcopenia, including chronic inflammation, molecular damage to…",
+    "url": "https://www.fightaging.org/archives/2026/12/reviewing-the-contribution-of-the-aging-gut-microbiome-to-sarcopenia/",
+    "top_development": true
+  },
+  {
+    "title": "A Review of Progress in Cell Reprogramming",
+    "source": "Fight Aging!",
+    "date": "2026-12-25",
+    "category": "Research",
+    "importance": "normal",
+    "description": "The promising approach of partial epigenetic reprogramming with Yamanaka factors to reset aged cell gene expression to a youthful state is only one form of reprogramming. More generally, reprogramming means to alter cell state in some durable and sizable way. This includes, for…",
+    "url": "https://www.fightaging.org/archives/2026/12/a-review-of-progress-in-cell-reprogramming/",
+    "top_development": false
+  },
+  {
+    "title": "AI helped write this liver drug’s FDA filing",
+    "source": "Longevity.Technology",
+    "date": "2026-12-25",
+    "category": "Clinical Trials",
+    "importance": "high",
+    "description": "Enveda’s pill for alcohol-associated liver disease is now in human testing, with Claude among the drafters of its paperwork. Drug development has a paperwork problem that few patients ever see. Before a new medicine can be given to people in the US, a company has to hand…",
+    "url": "https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/",
+    "top_development": true
+  },
+  {
+    "title": "Amydis finds ALS-linked protein in human retina",
+    "source": "Longevity.Technology",
+    "date": "2026-12-25",
+    "category": "Research",
+    "importance": "normal",
+    "description": "A fluorescent dye has lit up a telltale ALS protein in donated retinas, hinting at a new way to look into the nervous system. Anyone who has had an eye exam knows the routine. Chin on the rest, forehead forward, try not to blink. The person on the other side of the lens is…",
+    "url": "https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/",
+    "top_development": false
+  },
+  {
+    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+    "source": "ScienceDaily",
+    "date": "2026-12-24",
+    "category": "Research",
+    "importance": "normal",
+    "description": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "top_development": false
+  },
+  {
+    "title": "Investigating How Jellyfish Rejuvenate Themselves",
+    "source": "Lifespan.io",
+    "date": "2026-12-23",
+    "category": "Research",
+    "importance": "normal",
+    "description": "A recent study has shed light on the molecular basis of how the jellyfish Turritopsis dohrnii develops in reverse. Among the identified molecular players were some aging-related, evolutionarily conserved genes and pathways […]",
+    "url": "https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/",
     "top_development": false
   },
   {
@@ -35,78 +245,8 @@
     "date": "2026-12-22",
     "category": "Research",
     "importance": "normal",
-    "description": "Derya Unutmaz, M.D., a professor at the famed Jackson Laboratory with a long and fruitful career in immunology, has recently become something of an internet sensation due […]",
+    "description": "Derya Unutmaz, M.D., a professor at the famed Jackson Laboratory with a long and fruitful career in immunology, has recently become something of an internet sensation due to his strong views on AI. […]",
     "url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
-    "top_development": false
-  },
-  {
-    "title": "What a longevity gene gains in translation",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Buck Institute team links APOE2’s Alzheimer’s protection to a protein-building factor that can calm overconnected APOE4 neurons. Alzheimer’s genetics tends to dwell on misfortune. APOE4, the strongest genetic risk factor for the late-onset form of the disease, has had decades of…",
-    "url": "https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/",
-    "top_development": false
-  },
-  {
-    "title": "Dubai’s longevity regulator wants the evidence behind the advert",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Research",
-    "importance": "high",
-    "description": "A framework and a sandbox arrive in Q1 2027 – and longevity marketing claims in Dubai will need scientific evidence behind them. What it bills as the world’s first dedicated longevity regulator is about to start regulating. The Dubai Longevity Authority (DLA) has announced that…",
-    "url": "https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/",
-    "top_development": true
-  },
-  {
-    "title": "BioAge’s pill quells inflammation – now it has to pick its battles",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "All three doses of BGE-102 hit their Phase 2 target, but the heart trial the study was meant to inform is on pause. Inflammation is easier to measure than to blame. It simmers away in the background of heart disease, diabetes and much else that arrives with age, and a simple…",
-    "url": "https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/",
-    "top_development": true
-  },
-  {
-    "title": "Enveda advances fourth AI-discovered drug into clinical testing",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "Enveda has received FDA clearance for its investigational drug ENV-096 and dosed the first participants in a Phase 1 clinical trial for alcohol-associated liver disease (ALD). The post Enveda advances fourth AI-discovered drug into clinical testing appeared first on…",
-    "url": "https://longevity.technology/news/enveda-advances-fourth-ai-discovered-drug-into-clinical-testing/",
-    "top_development": true
-  },
-  {
-    "title": "Jupiter secures $80m to develop antibody for autoimmune diseases",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Funding",
-    "importance": "high",
-    "description": "Jupiter Neurosciences has completed its acquisition of Vibes Therapeutics and secured an expected $80 million through an oversubscribed private placement to advance its autoimmune disease pipeline. The post Jupiter secures $80m to develop antibody for autoimmune diseases…",
-    "url": "https://longevity.technology/news/jupiter-secures-80m-to-develop-antibody-for-autoimmune-diseases/",
-    "top_development": true
-  },
-  {
-    "title": "Partex.AI expands into MENA with Altibbi acquisition",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Industry",
-    "importance": "normal",
-    "description": "Partex.AI has acquired Altibbi, a digital health platform based in Jordan, expanding its presence in the Middle East and North Africa (MENA) and adding Arabic-language healthcare services to its portfolio. The post Partex.AI expands into MENA with Altibbi acquisition appeared…",
-    "url": "https://longevity.technology/news/partex-ai-expands-into-mena-with-altibbi-acquisition/",
-    "top_development": false
-  },
-  {
-    "title": "Sana begins clinical testing of stem cell therapy for type 1 diabetes",
-    "source": "Longevity.Technology",
-    "date": "2026-12-22",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "Sana Biotechnology has received FDA clearance to begin a Phase 1/2 clinical trial of SC451, an investigational stem cell-derived pancreatic islet therapy for type 1 diabetes. The company has also activated its first US clinical trial site, allowing patient enrollment to begin…",
-    "url": "https://longevity.technology/news/sana-begins-clinical-testing-of-stem-cell-therapy-for-type-1-diabetes/",
     "top_development": false
   },
   {
@@ -120,93 +260,13 @@
     "top_development": false
   },
   {
-    "title": "cGAS-STING Inflammatory Signaling in Osteoarthritis",
-    "source": "Fight Aging!",
-    "date": "2026-12-21",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The mechanisms governing inflammation are complex and progress through many parallel systems of signaling and regulation. In the matter of the chronic, unresolved inflammation of aging, these inflammatory signaling pathways become maladaptively active. One can't simply block the…",
-    "url": "https://www.fightaging.org/archives/2026/12/cgas-sting-inflammatory-signaling-in-osteoarthritis/",
-    "top_development": false
-  },
-  {
-    "title": "A Representative Genetic Study of Centenarians",
-    "source": "Fight Aging!",
-    "date": "2026-12-21",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Any given genetic study of human longevity typically confirms one or more of the small number of longevity-associated genes that show up robustly in many studies, and additionally finds a range of other associations that cannot be replicated in other study populations. Those…",
-    "url": "https://www.fightaging.org/archives/2026/12/a-representative-genetic-study-of-centenarians/",
-    "top_development": false
-  },
-  {
-    "title": "Metabolites from the Aging Gut Microbiome Affect Gene Expression in the Brain",
-    "source": "Fight Aging!",
-    "date": "2026-12-21",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The microbial species making up the gut microbiome generates a broad range of metabolite products, many of which are necessary for tissue function, and some of which are harmful. As the composition of the gut microbiome changes with age, species generating harmful metabolites…",
-    "url": "https://www.fightaging.org/archives/2026/12/metabolites-from-the-aging-gut-microbiome-affect-gene-expression-in-the-brain/",
-    "top_development": false
-  },
-  {
     "title": "Nucleolar Aging May Overwhelm Cells’ Protein Handling",
     "source": "Lifespan.io",
     "date": "2026-12-21",
     "category": "Research",
     "importance": "normal",
-    "description": "Researchers have found that the loss of cells’ ability to properly handle proteins may begin in the nucleolus, the part of the nucleus that builds protein-making machinery. A factory for factories The nucleolus, […]",
+    "description": "Researchers have found that the loss of cells’ ability to properly handle proteins may begin in the nucleolus, the part of the nucleus that builds protein-making machinery. A factory for […]",
     "url": "https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/",
-    "top_development": false
-  },
-  {
-    "title": "Longevity gets its own stage – and staging ground",
-    "source": "Longevity.Technology",
-    "date": "2026-12-21",
-    "category": "Biotech",
-    "importance": "normal",
-    "description": "A few days at GITEX, one conclusion – the gap between longevity science and ambition is closing faster in the UAE than anywhere else. Longevity had its own stage at GITEX Global in Dubai this year. LIVX ran as a dedicated biotech and longevity program inside one of the largest…",
-    "url": "https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/",
-    "top_development": false
-  },
-  {
-    "title": "FibroBiologics reports early safety for diabetic wound therapy",
-    "source": "Longevity.Technology",
-    "date": "2026-12-21",
-    "category": "Research",
-    "importance": "normal",
-    "description": "FibroBiologics reports no adverse events so far from tiny cell clusters placed on foot ulcers that resisted other care. A sore on the bottom of a foot may sound small. For many people with diabetes, it isn’t. Damaged nerves can hide the injury, poor blood flow can starve it, and…",
-    "url": "https://longevity.technology/news/fibrobiologics-reports-early-safety-for-diabetic-wound-therapy/",
-    "top_development": false
-  },
-  {
-    "title": "nuBioAge takes longevity doctors back to class",
-    "source": "Longevity.Technology",
-    "date": "2026-12-21",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "nuBioAge’s CALM 2027 conference will tackle peptides, hormones, testing and the business of running a longevity clinic. Patients are arriving at clinics with big questions. They’ve heard about peptides on a podcast, worn a sensor for a month and perhaps paid for a test that…",
-    "url": "https://longevity.technology/news/nubioage-takes-longevity-doctors-back-to-class/",
-    "top_development": false
-  },
-  {
-    "title": "Serina reports early motor improvements with Parkinson’s drug",
-    "source": "Longevity.Technology",
-    "date": "2026-12-21",
-    "category": "Research",
-    "importance": "high",
-    "description": "Serina Therapeutics has reported preliminary positive findings from the first two cohorts of its Phase 1b study of SER-252, an investigational long-acting apomorphine therapy for advanced Parkinson’s disease. The post Serina reports early motor improvements with Parkinson’s drug…",
-    "url": "https://longevity.technology/news/serina-reports-early-motor-improvements-with-parkinsons-drug/",
-    "top_development": false
-  },
-  {
-    "title": "MetaVia reports additional liver fat reductions with DA-1726",
-    "source": "Longevity.Technology",
-    "date": "2026-12-21",
-    "category": "Clinical Trials",
-    "importance": "high",
-    "description": "MetaVia has reported additional positive findings from a Phase 1 trial of DA-1726, an investigational dual GLP-1 and glucagon receptor agonist, showing a statistically significant reduction in liver fat relative to placebo. The post MetaVia reports additional liver fat…",
-    "url": "https://longevity.technology/news/metavia-reports-additional-liver-fat-reductions-with-da-1726/",
     "top_development": false
   },
   {
@@ -227,126 +287,6 @@
     "importance": "normal",
     "description": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
-    "top_development": false
-  },
-  {
-    "title": "Can the Reverse Development of Jellyfish Shed Any Light on Rejuvenation?",
-    "source": "Fight Aging!",
-    "date": "2026-12-18",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The small jellyfish species Turritopsis dohrnii exhibits an unusual life cycle, in that individuals can reverse the normal process of development when the environment favors that strategy. Normally a jellyfish develops from an immature larval stage to a polyp colony stage. The…",
-    "url": "https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/",
-    "top_development": false
-  },
-  {
-    "title": "Sleep Apnea Causes Proteomic Shifts Associated with Accelerated Aging",
-    "source": "Fight Aging!",
-    "date": "2026-12-18",
-    "category": "Funding",
-    "importance": "high",
-    "description": "Epidemiological data strongly suggests that sleep apnea is harmful. One can theorize on a range of mechanisms as to why that is the case, such as disrupted clearance of metabolic waste from the brain, and raised levels of stress signaling, inflammation, and oxidative stress…",
-    "url": "https://www.fightaging.org/archives/2026/12/sleep-apnea-causes-proteomic-shifts-associated-with-accelerated-aging/",
-    "top_development": false
-  },
-  {
-    "title": "Modeling the Landscape of Late Life Rejuvenation in Nematode Worms",
-    "source": "Fight Aging!",
-    "date": "2026-12-18",
-    "category": "Research",
-    "importance": "normal",
-    "description": "The Gero team's specialty is building data-driven models of aging and interventions that affect aging, and then theorizing on the features of those models to try to gain some insight into how best to approach the challenge of treating aging. You might recall their separation of…",
-    "url": "https://www.fightaging.org/archives/2026/12/modeling-the-landscape-of-late-life-rejuvenation-in-nematode-worms/",
-    "top_development": false
-  },
-  {
-    "title": "Richard Miller Has Seven Problems With Geroscience",
-    "source": "Lifespan.io",
-    "date": "2026-12-18",
-    "category": "Research",
-    "importance": "normal",
-    "description": "One of the scientists behind the Interventions Testing Program has published a sweeping critique of his field. Biological aging clocks, cellular senescence, and the Hallmarks of Aging […]",
-    "url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
-    "top_development": false
-  },
-  {
-    "title": "AI could spot early signs of Alzheimer’s in under a minute",
-    "source": "ScienceDaily",
-    "date": "2026-12-18",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-    "top_development": false
-  },
-  {
-    "title": "Your voice may reveal how fast your brain and body are aging",
-    "source": "ScienceDaily",
-    "date": "2026-12-18",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-    "top_development": false
-  },
-  {
-    "title": "Reversing a Feedback Loop of Kidney Senescence",
-    "source": "Lifespan.io",
-    "date": "2026-12-17",
-    "category": "Research",
-    "importance": "normal",
-    "description": "Researchers have found that senescent cells and inflammatory macrophages aggravate one another, discovered ways to undo this process, and published their findings in Cell Reports. Senescence, macrophages, and kidney […]",
-    "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/",
-    "top_development": false
-  },
-  {
-    "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
-    "source": "GEN",
-    "date": "2026-12-17",
-    "category": "Industry",
-    "importance": "normal",
-    "description": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as aging blockbusters lose U.S. patent exclusivity. The post Q&A…",
-    "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
-    "top_development": false
-  },
-  {
-    "title": "The secret to a longer life may involve less protein, not fewer calories",
-    "source": "ScienceDaily",
-    "date": "2026-12-16",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-    "top_development": false
-  },
-  {
-    "title": "A Gut Microbial Metabolite Alters RNA Splicing in the Brain",
-    "source": "Lifespan.io",
-    "date": "2026-12-15",
-    "category": "Research",
-    "importance": "normal",
-    "description": "A new study shows that TMAO, a microbial metabolite that becomes more abundant with age, affects how brain cells process RNA. This could help explain its previously observed detrimental effects on cognition […]",
-    "url": "https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/",
-    "top_development": false
-  },
-  {
-    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-    "source": "ScienceDaily",
-    "date": "2026-12-15",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins…",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-    "top_development": false
-  },
-  {
-    "title": "A Potential Molecular Reason Why Exercise Improves Memory",
-    "source": "Lifespan.io",
-    "date": "2026-12-14",
-    "category": "Protocols",
-    "importance": "normal",
-    "description": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer’s. Exercise is known to improve the brain Exercise and cognitive […]",
-    "url": "https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/",
     "top_development": false
   },
   {
