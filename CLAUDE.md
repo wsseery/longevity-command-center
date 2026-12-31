@@ -79,6 +79,10 @@ bridge, which leaves a `.git/index.lock` GitHub Desktop cannot clear.
 
 Who may merge is set by GLOBAL_INSTRUCTIONS §8a: a content-only PR merges itself once its
 required checks pass; every other PR needs Bill. Never merge by hand, never use `--admin`.
+One exception (Bill, 2026-12-31; GLOBAL core §8): the Thursday "Weekly SEO + hashtag + groups
+review" task merges its own `seo-weekly-*` and `go-links-*` PRs once every check on the head is
+green on GitHub and the PR is mergeable: metadata and wording only (titles, descriptions, H1,
+intro) or new `/go/` redirect pages; squash, head SHA pinned, never `--admin`. Nothing else.
 The gate is `.github/workflows/content-automerge.yml` (classification and the auto-merge
 switch), `site-checks.yml` (`playwright`, `compliance-grep`) and `content-rules.yml`, with the
 logic in `.github/checks/`. `python .github/checks/classify.py --git main HEAD` shows how a
