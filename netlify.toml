@@ -206,6 +206,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog-nia-interventions-testing-program.html"
+  to = "/blog-nia-interventions-testing-program"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog-biotech-hedge-funds.html"
   to = "/blog-biotech-hedge-funds"
   status = 301
